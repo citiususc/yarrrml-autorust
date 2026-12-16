@@ -1,0 +1,17 @@
+<#TriplesMap1> <http://w3id.org/rml/logicalSource> _:b1 ;
+	<http://w3id.org/rml/predicateObjectMap> _:b4 ;
+	<http://w3id.org/rml/subjectMap> _:b3 ;
+	a <http://w3id.org/rml/TriplesMap> .
+_:b1 <http://w3id.org/rml/iterator> "SELECT student.ID, student.Name FROM student" ;
+	<http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/SQL2008Query> ;
+	<http://w3id.org/rml/source> _:b2 .
+_:b2 a <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#Database> ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDSN> "CONNECTIONDSN" ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDriver> "com.mysql.cj.jdbc.Driver" ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#password> "" ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#username> "root" .
+_:b3 <http://w3id.org/rml/template> "http://example.com/{ID}/{Name}" .
+_:b4 <http://w3id.org/rml/objectMap> _:b6 ;
+	<http://w3id.org/rml/predicateMap> _:b5 .
+_:b5 <http://w3id.org/rml/constant> <http://example.com/id> .
+_:b6 <http://w3id.org/rml/reference> "ID" .

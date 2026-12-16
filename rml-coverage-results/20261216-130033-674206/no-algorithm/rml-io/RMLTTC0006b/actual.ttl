@@ -1,0 +1,20 @@
+@prefix rml: <http://w3id.org/rml/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+@prefix d2rq: <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix td: <https://www.w3.org/2019/wot/td#> .
+@prefix hctl: <https://www.w3.org/2019/wot/hypermedia#> .
+@prefix wotsec: <https://www.w3.org/2019/wot/security#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix formats: <http://www.w3.org/ns/formats/> .
+
+<#TargetDump1> rml:serialization formats:N-Quads ; rml:target [ a rml:FilePath ; rml:path "./dump1.nq.gz" ; rml:root rml:CurrentWorkingDirectory ; rml:compression rml:gzip ] .
+
+<#TriplesMap> a rml:TriplesMap ; rml:subjectMap [ rml:template "http://example.org/{$.id}" ; rml:logicalTarget <#TargetDump1> ] ; rml:logicalSource [ rml:source [ a rml:FilePath ; rml:path "Friends.json" ; rml:root rml:MappingDirectory ] ; rml:referenceFormulation rml:JSONPath ; rml:iterator "$[*]" ] ; rml:predicateObjectMap [ rml:predicateMap [ rml:constant <http://xmlns.com/foaf/0.1/name> ] ; rml:objectMap [ rml:reference "$.name" ] ] ; rml:predicateObjectMap [ rml:predicateMap [ rml:constant <http://xmlns.com/foaf/0.1/age> ] ; rml:objectMap [ rml:reference "$.age" ] ] .
+

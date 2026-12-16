@@ -1,0 +1,16 @@
+<#TriplesMap1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://w3id.org/rml/TriplesMap> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://w3id.org/rml/FilePath> .
+_:b2 <http://w3id.org/rml/path> "country_info.json" .
+_:b2 <http://w3id.org/rml/root> <http://w3id.org/rml/MappingDirectory> .
+_:b1 <http://w3id.org/rml/source> _:b2 .
+_:b1 <http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/JSONPath> .
+_:b1 <http://w3id.org/rml/iterator> "$.countries[*]" .
+<#TriplesMap1> <http://w3id.org/rml/logicalSource> _:b1 .
+_:b3 <http://w3id.org/rml/template> "http://example.com/{$['Country Code']}/{$.Name}" .
+<#TriplesMap1> <http://w3id.org/rml/subjectMap> _:b3 .
+_:b5 <http://w3id.org/rml/constant> <http://example.com/code> .
+_:b4 <http://w3id.org/rml/predicateMap> _:b5 .
+<#TriplesMap1> <http://w3id.org/rml/predicateObjectMap> _:b4 .
+_:b6 <http://w3id.org/rml/template> "\\{\\{\\{ {$['ISO 3166']} \\}\\}\\}" .
+_:b6 <http://w3id.org/rml/termType> <http://w3id.org/rml/Literal> .
+_:b4 <http://w3id.org/rml/objectMap> _:b6 .

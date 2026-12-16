@@ -1,0 +1,8 @@
+<#TriplesMap1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://w3id.org/rml/TriplesMap> .
+_:b1 <http://w3id.org/rml/constant> <http://example.com/Gaston> .
+<#TriplesMap1> <http://w3id.org/rml/subjectMap> _:b1 .
+_:b3 <http://w3id.org/rml/constant> <http://www.w3.org/2000/01/rdf-schema#label> .
+_:b2 <http://w3id.org/rml/predicateMap> _:b3 .
+<#TriplesMap1> <http://w3id.org/rml/predicateObjectMap> _:b2 .
+_:b4 <http://w3id.org/rml/constant> "Gaston Lagaffe"@fr-BE .
+_:b2 <http://w3id.org/rml/objectMap> _:b4 .

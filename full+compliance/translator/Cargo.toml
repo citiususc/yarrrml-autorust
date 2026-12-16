@@ -1,0 +1,12 @@
+[package]
+name = "yarrrml-translator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+oxrdf = "0.3"
+oxttl = "0.2"
+yaml-rust2 = { version = "0.13", default-features = false }
+
+[dev-dependencies]
+oxrdf = { version = "0.3", features = ["rdfc-10"] }

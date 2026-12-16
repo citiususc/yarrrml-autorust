@@ -1,0 +1,26 @@
+<#jsonSource> <http://w3id.org/rml/iterator> "$.people[*]" ;
+	<http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/JSONPath> ;
+	<http://w3id.org/rml/source> _:b3 ;
+	a <http://w3id.org/rml/LogicalSource> .
+<#jsonView> <http://w3id.org/rml/field> _:b1 , _:b2 ;
+	<http://w3id.org/rml/viewOn> <#jsonSource> ;
+	a <http://w3id.org/rml/LogicalView> .
+<#triplesMapPerson> <http://w3id.org/rml/logicalSource> <#jsonView> ;
+	<http://w3id.org/rml/predicateObjectMap> _:b5 ;
+	<http://w3id.org/rml/subjectMap> _:b4 ;
+	a <http://w3id.org/rml/TriplesMap> .
+_:b1 <http://w3id.org/rml/fieldName> "name" ;
+	<http://w3id.org/rml/reference> "$.name" ;
+	a <http://w3id.org/rml/ExpressionField> .
+_:b2 <http://w3id.org/rml/fieldName> "lastName" ;
+	<http://w3id.org/rml/reference> "$.lastName" ;
+	a <http://w3id.org/rml/ExpressionField> .
+_:b3 <http://w3id.org/rml/path> "people.json" ;
+	<http://w3id.org/rml/root> <http://w3id.org/rml/MappingDirectory> ;
+	a <http://w3id.org/rml/FilePath> .
+_:b4 <http://w3id.org/rml/template> "http://example.org/person/{name}" .
+_:b5 <http://w3id.org/rml/objectMap> _:b7 ;
+	<http://w3id.org/rml/predicateMap> _:b6 .
+_:b6 <http://w3id.org/rml/constant> <http://example.org/hasFullName> .
+_:b7 <http://w3id.org/rml/template> "{name} {lastName}" ;
+	<http://w3id.org/rml/termType> <http://w3id.org/rml/Literal> .

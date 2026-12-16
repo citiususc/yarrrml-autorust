@@ -1,0 +1,30 @@
+@prefix rml: <http://w3id.org/rml/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+@prefix d2rq: <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix td: <https://www.w3.org/2019/wot/td#> .
+@prefix hctl: <https://www.w3.org/2019/wot/hypermedia#> .
+@prefix wotsec: <https://www.w3.org/2019/wot/security#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix formats: <http://www.w3.org/ns/formats/> .
+
+<#csvSource> rml:source [ a rml:FilePath ; rml:path "people.csv" ; rml:root rml:MappingDirectory ] ; rml:referenceFormulation rml:CSV .
+
+<#jsonSource> rml:source [ a rml:FilePath ; rml:path "people.json" ; rml:root rml:MappingDirectory ] ; rml:referenceFormulation rml:JSONPath ; rml:iterator "$.people[*]" .
+
+<#additionalCsvSource> rml:source [ a rml:FilePath ; rml:path "people2.csv" ; rml:root rml:MappingDirectory ] ; rml:referenceFormulation rml:CSV .
+
+<#csvView> rml:viewOn <#csvSource> ; rml:field [ rml:fieldName "name" ; a rml:ExpressionField ; rml:reference "name" ] ; rml:field [ rml:fieldName "birthyear" ; a rml:ExpressionField ; rml:reference "birthyear" ] ; rml:innerJoin [ rml:parentLogicalView <#jsonView> ; rml:joinCondition [ rml:childMap [ rml:reference "name" ] ; rml:parentMap [ rml:reference "name" ] ] ; rml:field [ rml:fieldName "jsonItem" ; a rml:ExpressionField ; rml:reference "item" ] ] ; rml:innerJoin [ rml:parentLogicalView <#additionalCsvView> ; rml:joinCondition [ rml:childMap [ rml:reference "name" ] ; rml:parentMap [ rml:reference "name" ] ] ; rml:field [ rml:fieldName "csv2Id" ; a rml:ExpressionField ; rml:reference "id" ] ] .
+
+<#jsonView> rml:viewOn <#jsonSource> ; rml:field [ rml:fieldName "name" ; a rml:ExpressionField ; rml:reference "$.name" ] ; rml:field [ rml:fieldName "item" ; a rml:ExpressionField ; rml:reference "$.items[*]" ] .
+
+<#additionalCsvView> rml:viewOn <#additionalCsvSource> ; rml:field [ rml:fieldName "name" ; a rml:ExpressionField ; rml:reference "name" ] ; rml:field [ rml:fieldName "id" ; a rml:ExpressionField ; rml:reference "id" ] .
+
+<#triplesMapPerson> a rml:TriplesMap ; rml:subjectMap [ rml:template "http://example.org/person/{csv2Id}" ] ; rml:logicalSource <#csvView> ; rml:predicateObjectMap [ rml:predicateMap [ rml:constant <http://example.org/hasBirthYear> ] ; rml:objectMap [ rml:reference "birthyear" ; rml:datatypeMap [ rml:constant <http://www.w3.org/2001/XMLSchema#gYear> ] ] ] ; rml:predicateObjectMap [ rml:predicateMap [ rml:constant <http://example.org/hasItem> ] ; rml:objectMap [ rml:template "http://example.org/person/{csv2Id}/item/{jsonItem}" ] ] .
+

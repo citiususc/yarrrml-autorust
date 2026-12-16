@@ -1,0 +1,16 @@
+<#TriplesMap1> <http://w3id.org/rml/logicalSource> _:b1 ;
+	<http://w3id.org/rml/predicateObjectMap> _:b4 ;
+	<http://w3id.org/rml/subjectMap> _:b3 ;
+	a <http://w3id.org/rml/TriplesMap> .
+_:b1 <http://w3id.org/rml/iterator> "$.students[*]" ;
+	<http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/JSONPath> ;
+	<http://w3id.org/rml/source> _:b2 .
+_:b2 <http://w3id.org/rml/path> "student.json" ;
+	<http://w3id.org/rml/root> <http://w3id.org/rml/MappingDirectory> ;
+	a <http://w3id.org/rml/FilePath> .
+_:b3 <http://w3id.org/rml/template> "http://example.com/Student/{$.ID}/{$.Name}" .
+_:b4 <http://w3id.org/rml/objectMap> _:b7 ;
+	<http://w3id.org/rml/predicateMap> _:b5 , _:b6 .
+_:b5 <http://w3id.org/rml/constant> <http://example.com/name> .
+_:b6 <http://w3id.org/rml/constant> <http://xmlns.com/foaf/0.1/name> .
+_:b7 <http://w3id.org/rml/reference> "$.Name" .

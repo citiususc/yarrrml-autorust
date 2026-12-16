@@ -1,0 +1,17 @@
+<#TriplesMap1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://w3id.org/rml/TriplesMap> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#Database> .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDSN> "CONNECTIONDSN" .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDriver> "com.mysql.cj.jdbc.Driver" .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#username> "root" .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#password> "" .
+_:b1 <http://w3id.org/rml/source> _:b2 .
+_:b1 <http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/SQL2008Query> .
+_:b1 <http://w3id.org/rml/iterator> "\n        SELECT Name, COUNT(Sport)\n        FROM Student\n        GROUP BY Name\n        " .
+<#TriplesMap1> <http://w3id.org/rml/logicalSource> _:b1 .
+_:b3 <http://w3id.org/rml/template> "http://example.com/resource/student_{Name}" .
+<#TriplesMap1> <http://w3id.org/rml/subjectMap> _:b3 .
+_:b5 <http://w3id.org/rml/constant> <http://xmlns.com/foaf/0.1/name> .
+_:b4 <http://w3id.org/rml/predicateMap> _:b5 .
+<#TriplesMap1> <http://w3id.org/rml/predicateObjectMap> _:b4 .
+_:b6 <http://w3id.org/rml/reference> "Name" .
+_:b4 <http://w3id.org/rml/objectMap> _:b6 .

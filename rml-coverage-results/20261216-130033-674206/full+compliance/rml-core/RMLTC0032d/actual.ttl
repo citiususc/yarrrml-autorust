@@ -1,0 +1,10 @@
+<#TriplesMap1> <http://w3id.org/rml/predicateObjectMap> _:b2 ;
+	<http://w3id.org/rml/subjectMap> _:b1 ;
+	a <http://w3id.org/rml/TriplesMap> .
+_:b1 <http://w3id.org/rml/termType> <http://w3id.org/rml/BlankNode> .
+_:b2 <http://w3id.org/rml/objectMap> _:b4 ;
+	<http://w3id.org/rml/predicateMap> _:b3 .
+_:b3 <http://w3id.org/rml/constant> <http://www.w3.org/2000/01/rdf-schema#label> .
+_:b4 <http://w3id.org/rml/constant> "Gaston Lagaffe" ;
+	<http://w3id.org/rml/languageMap> _:b5 .
+_:b5 <http://w3id.org/rml/constant> "fr-BE" .

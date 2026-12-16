@@ -1,0 +1,17 @@
+<#TriplesMap1> a <http://w3id.org/rml/TriplesMap> .
+_:b1 <http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/SQL2008Query> ;
+	<http://w3id.org/rml/iterator> "SELECT ID, LastName, CONCAT(`FirstName`, '', `LastName`) as Name FROM student" .
+_:b2 a <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#Database> ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDSN> "CONNECTIONDSN" ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDriver> "com.mysql.cj.jdbc.Driver" ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#username> "root" ;
+	<http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#password> "" .
+_:b1 <http://w3id.org/rml/source> _:b2 .
+<#TriplesMap1> <http://w3id.org/rml/logicalSource> _:b1 .
+_:b3 <http://w3id.org/rml/template> "http://example.com/{ID}/{LastName}" .
+<#TriplesMap1> <http://w3id.org/rml/subjectMap> _:b3 ;
+	<http://w3id.org/rml/predicateObjectMap> _:b4 .
+_:b5 <http://w3id.org/rml/constant> <http://xmlns.com/foaf/0.1/name> .
+_:b4 <http://w3id.org/rml/predicateMap> _:b5 .
+_:b6 <http://w3id.org/rml/reference> "Name" .
+_:b4 <http://w3id.org/rml/objectMap> _:b6 .

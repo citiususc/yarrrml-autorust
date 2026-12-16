@@ -1,0 +1,17 @@
+<#TriplesMap1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://w3id.org/rml/TriplesMap> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#Database> .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDSN> "CONNECTIONDSN" .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#jdbcDriver> "org.postgresql.Driver" .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#username> "postgres" .
+_:b2 <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#password> "" .
+_:b1 <http://w3id.org/rml/source> _:b2 .
+_:b1 <http://w3id.org/rml/referenceFormulation> <http://w3id.org/rml/SQL2008Query> .
+_:b1 <http://w3id.org/rml/iterator> "\n      SELECT EMP.*, (CASE job\n        WHEN 'CLERK' THEN 'general-office'\n        WHEN 'NIGHTGUARD' THEN 'security'\n        WHEN 'ENGINEER' THEN 'engineering'\n      END) AS ROLE FROM EMP\n    " .
+<#TriplesMap1> <http://w3id.org/rml/logicalSource> _:b1 .
+_:b3 <http://w3id.org/rml/template> "http://data.example.com/employee/{empno}" .
+<#TriplesMap1> <http://w3id.org/rml/subjectMap> _:b3 .
+_:b5 <http://w3id.org/rml/constant> <http://example.com/ns#role> .
+_:b4 <http://w3id.org/rml/predicateMap> _:b5 .
+<#TriplesMap1> <http://w3id.org/rml/predicateObjectMap> _:b4 .
+_:b6 <http://w3id.org/rml/template> "http://data.example.com/roles/{role}" .
+_:b4 <http://w3id.org/rml/objectMap> _:b6 .

@@ -1,0 +1,15 @@
+[package]
+name = "yarrrml-translator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+oxiri = "=0.2.11"
+oxilangtag = "=0.1.6"
+regex = "=1.13.2"
+yaml-rust2 = { version = "=0.13.2", default-features = false }
+
+[dev-dependencies]
+oxttl = "=0.2.6"
+oxrdf = "=0.2.4"
+rdf-canon = "=0.15.3"

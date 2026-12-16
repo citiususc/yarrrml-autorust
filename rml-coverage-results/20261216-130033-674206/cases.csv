@@ -1,0 +1,1041 @@
+implementation,module,case,status,exit_code,warnings,warning_mismatch,detail,artifacts
+full,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-Alt
+full,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-Bag
+full,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-List
+full,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-Seq
+full,rml-cc,RMLTC-CC-0002-Bag,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0002-Bag
+full,rml-cc,RMLTC-CC-0002-List,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0002-List
+full,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0003-EB
+full,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0003-EL
+full,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0003-EL-BN
+full,rml-cc,RMLTC-CC-0003-EL-Named,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 22.,full/rml-cc/RMLTC-CC-0003-EL-Named
+full,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0003-NELb
+full,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full/rml-cc/RMLTC-CC-0004-SM1
+full,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full/rml-cc/RMLTC-CC-0004-SM2
+full,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full/rml-cc/RMLTC-CC-0004-SM4
+full,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full/rml-cc/RMLTC-CC-0004-SM5
+full,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,full/rml-cc/RMLTC-CC-0005-App1
+full,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-cc/RMLTC-CC-0005-Car1
+full,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0006-IT0
+full,rml-cc,RMLTC-CC-0006-IT1,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0006-IT1
+full,rml-cc,RMLTC-CC-0006-IT2,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-cc/RMLTC-CC-0006-IT2
+full,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0006-IT3
+full,rml-cc,RMLTC-CC-0006-IT4,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0006-IT4
+full,rml-cc,RMLTC-CC-0006-IT5,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-cc/RMLTC-CC-0006-IT5
+full,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,full/rml-cc/RMLTC-CC-0007-NES
+full,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0008-ROMa
+full,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0008-ROMb
+full,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,full/rml-cc/RMLTC-CC-0010-Lista
+full,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0010-Listb
+full,rml-core,RMLTC0000-JSON,normalized,0,0,False,,full/rml-core/RMLTC0000-JSON
+full,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0001b-JSON
+full,rml-core,RMLTC0002a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0002a-JSON
+full,rml-core,RMLTC0002b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0002b-JSON
+full,rml-core,RMLTC0003c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0003c-JSON
+full,rml-core,RMLTC0004a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0004a-JSON
+full,rml-core,RMLTC0005a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0005a-JSON
+full,rml-core,RMLTC0006a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0006a-JSON
+full,rml-core,RMLTC0007a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0007a-JSON
+full,rml-core,RMLTC0007b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0007b-JSON
+full,rml-core,RMLTC0007c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0007c-JSON
+full,rml-core,RMLTC0007e-JSON,normalized,0,0,False,,full/rml-core/RMLTC0007e-JSON
+full,rml-core,RMLTC0007f-JSON,normalized,0,0,False,,full/rml-core/RMLTC0007f-JSON
+full,rml-core,RMLTC0007g-JSON,normalized,0,0,False,,full/rml-core/RMLTC0007g-JSON
+full,rml-core,RMLTC0008a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0008a-JSON
+full,rml-core,RMLTC0008b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0008b-JSON
+full,rml-core,RMLTC0008c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0008c-JSON
+full,rml-core,RMLTC0009a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0009a-JSON
+full,rml-core,RMLTC0009b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0009b-JSON
+full,rml-core,RMLTC0010a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0010a-JSON
+full,rml-core,RMLTC0010b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0010b-JSON
+full,rml-core,RMLTC0010c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0010c-JSON
+full,rml-core,RMLTC0011b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0011b-JSON
+full,rml-core,RMLTC0012a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0012a-JSON
+full,rml-core,RMLTC0012b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0012b-JSON
+full,rml-core,RMLTC0012e-JSON,normalized,0,0,False,,full/rml-core/RMLTC0012e-JSON
+full,rml-core,RMLTC0013a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0013a-JSON
+full,rml-core,RMLTC0015a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0015a-JSON
+full,rml-core,RMLTC0019a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0019a-JSON
+full,rml-core,RMLTC0020a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0020a-JSON
+full,rml-core,RMLTC0021a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0021a-JSON
+full,rml-core,RMLTC0022a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0022a-JSON
+full,rml-core,RMLTC0022b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0022b-JSON
+full,rml-core,RMLTC0022c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0022c-JSON
+full,rml-core,RMLTC0022d-JSON,normalized,0,0,False,,full/rml-core/RMLTC0022d-JSON
+full,rml-core,RMLTC0022e-JSON,normalized,0,0,False,,full/rml-core/RMLTC0022e-JSON
+full,rml-core,RMLTC0023f-JSON,normalized,0,0,False,,full/rml-core/RMLTC0023f-JSON
+full,rml-core,RMLTC0025a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0025a-JSON
+full,rml-core,RMLTC0025c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0025c-JSON
+full,rml-core,RMLTC0026a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0026a-JSON
+full,rml-core,RMLTC0026b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0026b-JSON
+full,rml-core,RMLTC0026c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0026c-JSON
+full,rml-core,RMLTC0026d-JSON,normalized,0,0,False,,full/rml-core/RMLTC0026d-JSON
+full,rml-core,RMLTC0027a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0027a-JSON
+full,rml-core,RMLTC0027b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0027b-JSON
+full,rml-core,RMLTC0027c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0027c-JSON
+full,rml-core,RMLTC0028a-JSON,mismatch,0,0,False,Generated RDF has 17 triples. Reference has 15.,full/rml-core/RMLTC0028a-JSON
+full,rml-core,RMLTC0028b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0028b-JSON
+full,rml-core,RMLTC0028c-JSON,mismatch,0,0,False,Generated RDF has 17 triples. Reference has 15.,full/rml-core/RMLTC0028c-JSON
+full,rml-core,RMLTC0029a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0029a-JSON
+full,rml-core,RMLTC0030a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030a-JSON
+full,rml-core,RMLTC0030b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030b-JSON
+full,rml-core,RMLTC0030c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030c-JSON
+full,rml-core,RMLTC0030d-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030d-JSON
+full,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030e-JSON
+full,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030f-JSON
+full,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0031a-JSON
+full,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0031b-JSON
+full,rml-core,RMLTC0031c-JSON,mismatch,0,0,False,Generated RDF has 18 triples. Reference has 18.,full/rml-core/RMLTC0031c-JSON
+full,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 10 triples. Reference has 9.,full/rml-core/RMLTC0032a
+full,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 10 triples. Reference has 9.,full/rml-core/RMLTC0032d
+full,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0033a-JSON
+full,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0001-CSV
+full,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0002-CSV
+full,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,full/rml-fnml/RMLFNMLTC0003-CSV
+full,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0004-CSV
+full,rml-fnml,RMLFNMLTC0005-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0005-CSV
+full,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full/rml-fnml/RMLFNMLTC0007-CSV
+full,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full/rml-fnml/RMLFNMLTC0008-CSV
+full,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0011-CSV
+full,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full/rml-fnml/RMLFNMLTC0021-CSV
+full,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0031-CSV
+full,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full/rml-fnml/RMLFNMLTC0032-CSV
+full,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0041-CSV
+full,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,full/rml-fnml/RMLFNMLTC0051-CSV
+full,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,full/rml-fnml/RMLFNMLTC0061-CSV
+full,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full/rml-fnml/RMLFNMLTC0071-CSV
+full,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full/rml-fnml/RMLFNMLTC0081-CSV
+full,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0200
+full,rml-io,RMLSTC0001a,normalized,0,0,False,,full/rml-io/RMLSTC0001a
+full,rml-io,RMLSTC0001b,normalized,0,0,False,,full/rml-io/RMLSTC0001b
+full,rml-io,RMLSTC0002b,normalized,0,0,False,,full/rml-io/RMLSTC0002b
+full,rml-io,RMLSTC0002c,normalized,0,0,False,,full/rml-io/RMLSTC0002c
+full,rml-io,RMLSTC0002d,normalized,0,0,False,,full/rml-io/RMLSTC0002d
+full,rml-io,RMLSTC0002e,normalized,0,0,False,,full/rml-io/RMLSTC0002e
+full,rml-io,RMLSTC0003,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 22.,full/rml-io/RMLSTC0003
+full,rml-io,RMLSTC0004a,normalized,0,0,False,,full/rml-io/RMLSTC0004a
+full,rml-io,RMLSTC0004b,normalized,0,0,False,,full/rml-io/RMLSTC0004b
+full,rml-io,RMLSTC0004c,normalized,0,0,False,,full/rml-io/RMLSTC0004c
+full,rml-io,RMLSTC0006a,normalized,0,0,False,,full/rml-io/RMLSTC0006a
+full,rml-io,RMLSTC0006b,normalized,0,0,False,,full/rml-io/RMLSTC0006b
+full,rml-io,RMLSTC0007a,normalized,0,0,False,,full/rml-io/RMLSTC0007a
+full,rml-io,RMLSTC0007b,normalized,0,0,False,,full/rml-io/RMLSTC0007b
+full,rml-io,RMLSTC0007c,normalized,0,0,False,,full/rml-io/RMLSTC0007c
+full,rml-io,RMLSTC0007d,normalized,0,0,False,,full/rml-io/RMLSTC0007d
+full,rml-io,RMLSTC0008a,normalized,0,0,False,,full/rml-io/RMLSTC0008a
+full,rml-io,RMLSTC0008b,normalized,0,0,False,,full/rml-io/RMLSTC0008b
+full,rml-io,RMLSTC0011a,normalized,0,0,False,,full/rml-io/RMLSTC0011a
+full,rml-io,RMLSTC0011b,normalized,0,0,False,,full/rml-io/RMLSTC0011b
+full,rml-io,RMLSTC0011c,normalized,0,0,False,,full/rml-io/RMLSTC0011c
+full,rml-io,RMLSTC0011d,normalized,0,0,False,,full/rml-io/RMLSTC0011d
+full,rml-io,RMLSTC0011e,normalized,0,0,False,,full/rml-io/RMLSTC0011e
+full,rml-io,RMLSTC0012a,normalized,0,0,False,,full/rml-io/RMLSTC0012a
+full,rml-io,RMLSTC0012b,normalized,0,0,False,,full/rml-io/RMLSTC0012b
+full,rml-io,RMLSTC0012c,normalized,0,0,False,,full/rml-io/RMLSTC0012c
+full,rml-io,RMLSTC0012d,normalized,0,0,False,,full/rml-io/RMLSTC0012d
+full,rml-io,RMLSTC0012e,normalized,0,0,False,,full/rml-io/RMLSTC0012e
+full,rml-io,RMLTTC0001a,normalized,0,0,False,,full/rml-io/RMLTTC0001a
+full,rml-io,RMLTTC0001b,normalized,0,0,False,,full/rml-io/RMLTTC0001b
+full,rml-io,RMLTTC0001c,normalized,0,0,False,,full/rml-io/RMLTTC0001c
+full,rml-io,RMLTTC0001d,normalized,0,0,False,,full/rml-io/RMLTTC0001d
+full,rml-io,RMLTTC0001e,normalized,0,0,False,,full/rml-io/RMLTTC0001e
+full,rml-io,RMLTTC0001f,normalized,0,0,False,,full/rml-io/RMLTTC0001f
+full,rml-io,RMLTTC0002a,normalized,0,0,False,,full/rml-io/RMLTTC0002a
+full,rml-io,RMLTTC0002b,normalized,0,0,False,,full/rml-io/RMLTTC0002b
+full,rml-io,RMLTTC0002c,normalized,0,0,False,,full/rml-io/RMLTTC0002c
+full,rml-io,RMLTTC0002d,normalized,0,0,False,,full/rml-io/RMLTTC0002d
+full,rml-io,RMLTTC0002e,normalized,0,0,False,,full/rml-io/RMLTTC0002e
+full,rml-io,RMLTTC0002f,normalized,0,0,False,,full/rml-io/RMLTTC0002f
+full,rml-io,RMLTTC0002g,normalized,0,0,False,,full/rml-io/RMLTTC0002g
+full,rml-io,RMLTTC0002h,normalized,0,0,False,,full/rml-io/RMLTTC0002h
+full,rml-io,RMLTTC0002i,normalized,0,0,False,,full/rml-io/RMLTTC0002i
+full,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,full/rml-io/RMLTTC0002j
+full,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,full/rml-io/RMLTTC0002k
+full,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,full/rml-io/RMLTTC0002l
+full,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,full/rml-io/RMLTTC0002m
+full,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,full/rml-io/RMLTTC0002n
+full,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,full/rml-io/RMLTTC0002o
+full,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,full/rml-io/RMLTTC0002p
+full,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,full/rml-io/RMLTTC0002q
+full,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0002r
+full,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 48.,full/rml-io/RMLTTC0003a
+full,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004a
+full,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004b
+full,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004c
+full,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004e
+full,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004f
+full,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004g
+full,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0005a
+full,rml-io,RMLTTC0005b,mismatch,0,1,True,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0005b
+full,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006b
+full,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006c
+full,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006d
+full,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006e
+full,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0001a
+full,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0003a
+full,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0003d
+full,rml-io-registry,RMLIOREGTC0003e,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0003e
+full,rml-io-registry,RMLIOREGTC0004a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004a
+full,rml-io-registry,RMLIOREGTC0004c,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004c
+full,rml-io-registry,RMLIOREGTC0004f,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004f
+full,rml-io-registry,RMLIOREGTC0004k,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004k
+full,rml-io-registry,RMLIOREGTC0004l,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004l
+full,rml-io-registry,RMLIOREGTC0004n,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004n
+full,rml-io-registry,RMLIOREGTC0004o,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004o
+full,rml-io-registry,RMLIOREGTC0004p,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004p
+full,rml-io-registry,RMLIOREGTC0004q,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004q
+full,rml-io-registry,RMLIOREGTC0004r,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004r
+full,rml-io-registry,RMLIOREGTC0004s,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004s
+full,rml-io-registry,RMLIOREGTC0004t,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004t
+full,rml-io-registry,RMLIOREGTC0004u,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004u
+full,rml-io-registry,RMLIOREGTC0004v,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004v
+full,rml-io-registry,RMLIOREGTC0004w,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004w
+full,rml-io-registry,RMLIOREGTC0004x,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004x
+full,rml-io-registry,RMLIOREGTC0004y,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004y
+full,rml-io-registry,RMLIOREGTC0004z,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0004z
+full,rml-io-registry,RMLIOREGTC0005a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005a
+full,rml-io-registry,RMLIOREGTC0005f,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005f
+full,rml-io-registry,RMLIOREGTC0005k,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005k
+full,rml-io-registry,RMLIOREGTC0005l,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005l
+full,rml-io-registry,RMLIOREGTC0005n,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005n
+full,rml-io-registry,RMLIOREGTC0005o,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005o
+full,rml-io-registry,RMLIOREGTC0005p,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005p
+full,rml-io-registry,RMLIOREGTC0005q,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005q
+full,rml-io-registry,RMLIOREGTC0005r,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005r
+full,rml-io-registry,RMLIOREGTC0005s,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005s
+full,rml-io-registry,RMLIOREGTC0005t,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005t
+full,rml-io-registry,RMLIOREGTC0005u,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005u
+full,rml-io-registry,RMLIOREGTC0005v,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005v
+full,rml-io-registry,RMLIOREGTC0005w,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005w
+full,rml-io-registry,RMLIOREGTC0005x,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005x
+full,rml-io-registry,RMLIOREGTC0005y,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005y
+full,rml-io-registry,RMLIOREGTC0005z,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0005z
+full,rml-io-registry,RMLIOREGTC0006a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006a
+full,rml-io-registry,RMLIOREGTC0006c,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006c
+full,rml-io-registry,RMLIOREGTC0006f,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006f
+full,rml-io-registry,RMLIOREGTC0006k,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006k
+full,rml-io-registry,RMLIOREGTC0006l,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006l
+full,rml-io-registry,RMLIOREGTC0006n,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006n
+full,rml-io-registry,RMLIOREGTC0006p,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006p
+full,rml-io-registry,RMLIOREGTC0006q,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006q
+full,rml-io-registry,RMLIOREGTC0006r,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006r
+full,rml-io-registry,RMLIOREGTC0006s,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006s
+full,rml-io-registry,RMLIOREGTC0006t,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006t
+full,rml-io-registry,RMLIOREGTC0006u,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006u
+full,rml-io-registry,RMLIOREGTC0006v,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006v
+full,rml-io-registry,RMLIOREGTC0006w,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006w
+full,rml-io-registry,RMLIOREGTC0006x,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006x
+full,rml-io-registry,RMLIOREGTC0006y,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006y
+full,rml-io-registry,RMLIOREGTC0006z,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0006z
+full,rml-io-registry,RMLIOREGTC0012c,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0012c
+full,rml-io-registry,RMLIOREGTC0012g,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0012g
+full,rml-lv,RMLLVTC0000a,normalized,0,0,False,,full/rml-lv/RMLLVTC0000a
+full,rml-lv,RMLLVTC0000b,normalized,0,0,False,,full/rml-lv/RMLLVTC0000b
+full,rml-lv,RMLLVTC0000c,normalized,0,0,False,,full/rml-lv/RMLLVTC0000c
+full,rml-lv,RMLLVTC0001b,normalized,0,0,False,,full/rml-lv/RMLLVTC0001b
+full,rml-lv,RMLLVTC0001c,normalized,0,0,False,,full/rml-lv/RMLLVTC0001c
+full,rml-lv,RMLLVTC0001d,normalized,0,0,False,,full/rml-lv/RMLLVTC0001d
+full,rml-lv,RMLLVTC0002a,normalized,0,0,False,,full/rml-lv/RMLLVTC0002a
+full,rml-lv,RMLLVTC0002b,normalized,0,0,False,,full/rml-lv/RMLLVTC0002b
+full,rml-lv,RMLLVTC0002c,normalized,0,0,False,,full/rml-lv/RMLLVTC0002c
+full,rml-lv,RMLLVTC0003a,normalized,0,0,False,,full/rml-lv/RMLLVTC0003a
+full,rml-lv,RMLLVTC0003b,normalized,0,0,False,,full/rml-lv/RMLLVTC0003b
+full,rml-lv,RMLLVTC0003c,normalized,0,0,False,,full/rml-lv/RMLLVTC0003c
+full,rml-lv,RMLLVTC0004a,normalized,0,0,False,,full/rml-lv/RMLLVTC0004a
+full,rml-lv,RMLLVTC0004b,normalized,0,0,False,,full/rml-lv/RMLLVTC0004b
+full,rml-lv,RMLLVTC0004c,normalized,0,0,False,,full/rml-lv/RMLLVTC0004c
+full,rml-lv,RMLLVTC0004d,normalized,0,0,False,,full/rml-lv/RMLLVTC0004d
+full,rml-lv,RMLLVTC0006a,normalized,0,0,False,,full/rml-lv/RMLLVTC0006a
+full,rml-lv,RMLLVTC0006b,normalized,0,0,False,,full/rml-lv/RMLLVTC0006b
+full,rml-lv,RMLLVTC0006c,normalized,0,0,False,,full/rml-lv/RMLLVTC0006c
+full,rml-lv,RMLLVTC0006d,normalized,0,0,False,,full/rml-lv/RMLLVTC0006d
+full,rml-lv,RMLLVTC0006e,normalized,0,0,False,,full/rml-lv/RMLLVTC0006e
+full,rml-lv,RMLLVTC0006f,normalized,0,0,False,,full/rml-lv/RMLLVTC0006f
+full,rml-lv,RMLLVTC0007a,normalized,0,0,False,,full/rml-lv/RMLLVTC0007a
+full,rml-lv,RMLLVTC0007b,normalized,0,0,False,,full/rml-lv/RMLLVTC0007b
+full,rml-lv,RMLLVTC0007c,normalized,0,0,False,,full/rml-lv/RMLLVTC0007c
+full,rml-lv,RMLLVTC0010a,normalized,0,0,False,,full/rml-lv/RMLLVTC0010a
+full,rml-lv,RMLLVTC0010b,normalized,0,0,False,,full/rml-lv/RMLLVTC0010b
+full,rml-lv,RMLLVTC0010c,normalized,0,0,False,,full/rml-lv/RMLLVTC0010c
+full,rml-lv,RMLLVTC0010d,normalized,0,0,False,,full/rml-lv/RMLLVTC0010d
+full,rml-lv,RMLLVTC0010e,normalized,0,0,False,,full/rml-lv/RMLLVTC0010e
+full+compliance,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-Alt
+full+compliance,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-Bag
+full+compliance,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-List
+full+compliance,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-Seq
+full+compliance,rml-cc,RMLTC-CC-0002-Bag,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0002-Bag
+full+compliance,rml-cc,RMLTC-CC-0002-List,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0002-List
+full+compliance,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full+compliance/rml-cc/RMLTC-CC-0003-EB
+full+compliance,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full+compliance/rml-cc/RMLTC-CC-0003-EL
+full+compliance,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-EL-BN
+full+compliance,rml-cc,RMLTC-CC-0003-EL-Named,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-EL-Named
+full+compliance,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0003-NELb
+full+compliance,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full+compliance/rml-cc/RMLTC-CC-0004-SM1
+full+compliance,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full+compliance/rml-cc/RMLTC-CC-0004-SM2
+full+compliance,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full+compliance/rml-cc/RMLTC-CC-0004-SM4
+full+compliance,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full+compliance/rml-cc/RMLTC-CC-0004-SM5
+full+compliance,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,full+compliance/rml-cc/RMLTC-CC-0005-App1
+full+compliance,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-cc/RMLTC-CC-0005-Car1
+full+compliance,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0006-IT0
+full+compliance,rml-cc,RMLTC-CC-0006-IT1,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT1
+full+compliance,rml-cc,RMLTC-CC-0006-IT2,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT2
+full+compliance,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0006-IT3
+full+compliance,rml-cc,RMLTC-CC-0006-IT4,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT4
+full+compliance,rml-cc,RMLTC-CC-0006-IT5,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT5
+full+compliance,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,full+compliance/rml-cc/RMLTC-CC-0007-NES
+full+compliance,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0008-ROMa
+full+compliance,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0008-ROMb
+full+compliance,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,full+compliance/rml-cc/RMLTC-CC-0010-Lista
+full+compliance,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0010-Listb
+full+compliance,rml-core,RMLTC0000-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0000-JSON
+full+compliance,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0001b-JSON
+full+compliance,rml-core,RMLTC0002a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0002a-JSON
+full+compliance,rml-core,RMLTC0002b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0002b-JSON
+full+compliance,rml-core,RMLTC0003c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0003c-JSON
+full+compliance,rml-core,RMLTC0004a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0004a-JSON
+full+compliance,rml-core,RMLTC0005a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0005a-JSON
+full+compliance,rml-core,RMLTC0006a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0006a-JSON
+full+compliance,rml-core,RMLTC0007a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0007a-JSON
+full+compliance,rml-core,RMLTC0007b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0007b-JSON
+full+compliance,rml-core,RMLTC0007c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0007c-JSON
+full+compliance,rml-core,RMLTC0007e-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0007e-JSON
+full+compliance,rml-core,RMLTC0007f-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0007f-JSON
+full+compliance,rml-core,RMLTC0007g-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0007g-JSON
+full+compliance,rml-core,RMLTC0008a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0008a-JSON
+full+compliance,rml-core,RMLTC0008b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0008b-JSON
+full+compliance,rml-core,RMLTC0008c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0008c-JSON
+full+compliance,rml-core,RMLTC0009a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0009a-JSON
+full+compliance,rml-core,RMLTC0009b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0009b-JSON
+full+compliance,rml-core,RMLTC0010a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0010a-JSON
+full+compliance,rml-core,RMLTC0010b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0010b-JSON
+full+compliance,rml-core,RMLTC0010c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0010c-JSON
+full+compliance,rml-core,RMLTC0011b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0011b-JSON
+full+compliance,rml-core,RMLTC0012a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0012a-JSON
+full+compliance,rml-core,RMLTC0012b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0012b-JSON
+full+compliance,rml-core,RMLTC0012e-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0012e-JSON
+full+compliance,rml-core,RMLTC0013a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0013a-JSON
+full+compliance,rml-core,RMLTC0015a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0015a-JSON
+full+compliance,rml-core,RMLTC0019a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0019a-JSON
+full+compliance,rml-core,RMLTC0020a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0020a-JSON
+full+compliance,rml-core,RMLTC0021a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0021a-JSON
+full+compliance,rml-core,RMLTC0022a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0022a-JSON
+full+compliance,rml-core,RMLTC0022b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0022b-JSON
+full+compliance,rml-core,RMLTC0022c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0022c-JSON
+full+compliance,rml-core,RMLTC0022d-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0022d-JSON
+full+compliance,rml-core,RMLTC0022e-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0022e-JSON
+full+compliance,rml-core,RMLTC0023f-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0023f-JSON
+full+compliance,rml-core,RMLTC0025a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0025a-JSON
+full+compliance,rml-core,RMLTC0025c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0025c-JSON
+full+compliance,rml-core,RMLTC0026a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0026a-JSON
+full+compliance,rml-core,RMLTC0026b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0026b-JSON
+full+compliance,rml-core,RMLTC0026c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0026c-JSON
+full+compliance,rml-core,RMLTC0026d-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0026d-JSON
+full+compliance,rml-core,RMLTC0027a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0027a-JSON
+full+compliance,rml-core,RMLTC0027b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0027b-JSON
+full+compliance,rml-core,RMLTC0027c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0027c-JSON
+full+compliance,rml-core,RMLTC0028a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0028a-JSON
+full+compliance,rml-core,RMLTC0028b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0028b-JSON
+full+compliance,rml-core,RMLTC0028c-JSON,mismatch,0,0,False,Generated RDF has 17 triples. Reference has 15.,full+compliance/rml-core/RMLTC0028c-JSON
+full+compliance,rml-core,RMLTC0029a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0029a-JSON
+full+compliance,rml-core,RMLTC0030a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030a-JSON
+full+compliance,rml-core,RMLTC0030b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030b-JSON
+full+compliance,rml-core,RMLTC0030c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030c-JSON
+full+compliance,rml-core,RMLTC0030d-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030d-JSON
+full+compliance,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030e-JSON
+full+compliance,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030f-JSON
+full+compliance,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0031a-JSON
+full+compliance,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0031b-JSON
+full+compliance,rml-core,RMLTC0031c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0031c-JSON
+full+compliance,rml-core,RMLTC0032a,normalized,0,0,False,,full+compliance/rml-core/RMLTC0032a
+full+compliance,rml-core,RMLTC0032d,normalized,0,0,False,,full+compliance/rml-core/RMLTC0032d
+full+compliance,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0033a-JSON
+full+compliance,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0001-CSV
+full+compliance,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0002-CSV
+full+compliance,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,full+compliance/rml-fnml/RMLFNMLTC0003-CSV
+full+compliance,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0004-CSV
+full+compliance,rml-fnml,RMLFNMLTC0005-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0005-CSV
+full+compliance,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full+compliance/rml-fnml/RMLFNMLTC0007-CSV
+full+compliance,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full+compliance/rml-fnml/RMLFNMLTC0008-CSV
+full+compliance,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0011-CSV
+full+compliance,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full+compliance/rml-fnml/RMLFNMLTC0021-CSV
+full+compliance,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0031-CSV
+full+compliance,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full+compliance/rml-fnml/RMLFNMLTC0032-CSV
+full+compliance,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0041-CSV
+full+compliance,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,full+compliance/rml-fnml/RMLFNMLTC0051-CSV
+full+compliance,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,full+compliance/rml-fnml/RMLFNMLTC0061-CSV
+full+compliance,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full+compliance/rml-fnml/RMLFNMLTC0071-CSV
+full+compliance,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full+compliance/rml-fnml/RMLFNMLTC0081-CSV
+full+compliance,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0200
+full+compliance,rml-io,RMLSTC0001a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0001a
+full+compliance,rml-io,RMLSTC0001b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0001b
+full+compliance,rml-io,RMLSTC0002b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0002b
+full+compliance,rml-io,RMLSTC0002c,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0002c
+full+compliance,rml-io,RMLSTC0002d,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0002d
+full+compliance,rml-io,RMLSTC0002e,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0002e
+full+compliance,rml-io,RMLSTC0003,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 22.,full+compliance/rml-io/RMLSTC0003
+full+compliance,rml-io,RMLSTC0004a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0004a
+full+compliance,rml-io,RMLSTC0004b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0004b
+full+compliance,rml-io,RMLSTC0004c,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0004c
+full+compliance,rml-io,RMLSTC0006a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0006a
+full+compliance,rml-io,RMLSTC0006b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0006b
+full+compliance,rml-io,RMLSTC0007a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0007a
+full+compliance,rml-io,RMLSTC0007b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0007b
+full+compliance,rml-io,RMLSTC0007c,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0007c
+full+compliance,rml-io,RMLSTC0007d,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0007d
+full+compliance,rml-io,RMLSTC0008a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0008a
+full+compliance,rml-io,RMLSTC0008b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0008b
+full+compliance,rml-io,RMLSTC0011a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0011a
+full+compliance,rml-io,RMLSTC0011b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0011b
+full+compliance,rml-io,RMLSTC0011c,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0011c
+full+compliance,rml-io,RMLSTC0011d,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0011d
+full+compliance,rml-io,RMLSTC0011e,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0011e
+full+compliance,rml-io,RMLSTC0012a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0012a
+full+compliance,rml-io,RMLSTC0012b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0012b
+full+compliance,rml-io,RMLSTC0012c,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0012c
+full+compliance,rml-io,RMLSTC0012d,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0012d
+full+compliance,rml-io,RMLSTC0012e,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0012e
+full+compliance,rml-io,RMLTTC0001a,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0001a
+full+compliance,rml-io,RMLTTC0001b,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0001b
+full+compliance,rml-io,RMLTTC0001c,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0001c
+full+compliance,rml-io,RMLTTC0001d,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0001d
+full+compliance,rml-io,RMLTTC0001e,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0001e
+full+compliance,rml-io,RMLTTC0001f,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0001f
+full+compliance,rml-io,RMLTTC0002a,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002a
+full+compliance,rml-io,RMLTTC0002b,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002b
+full+compliance,rml-io,RMLTTC0002c,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002c
+full+compliance,rml-io,RMLTTC0002d,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002d
+full+compliance,rml-io,RMLTTC0002e,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002e
+full+compliance,rml-io,RMLTTC0002f,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002f
+full+compliance,rml-io,RMLTTC0002g,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002g
+full+compliance,rml-io,RMLTTC0002h,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002h
+full+compliance,rml-io,RMLTTC0002i,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002i
+full+compliance,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 40.,full+compliance/rml-io/RMLTTC0002j
+full+compliance,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 38 triples. Reference has 42.,full+compliance/rml-io/RMLTTC0002k
+full+compliance,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 40.,full+compliance/rml-io/RMLTTC0002l
+full+compliance,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 38.,full+compliance/rml-io/RMLTTC0002m
+full+compliance,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 38.,full+compliance/rml-io/RMLTTC0002n
+full+compliance,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 38 triples. Reference has 42.,full+compliance/rml-io/RMLTTC0002o
+full+compliance,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 43 triples. Reference has 48.,full+compliance/rml-io/RMLTTC0002p
+full+compliance,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 43 triples. Reference has 48.,full+compliance/rml-io/RMLTTC0002q
+full+compliance,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0002r
+full+compliance,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 44 triples. Reference has 48.,full+compliance/rml-io/RMLTTC0003a
+full+compliance,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004a
+full+compliance,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004b
+full+compliance,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004c
+full+compliance,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004e
+full+compliance,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004f
+full+compliance,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004g
+full+compliance,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0005a
+full+compliance,rml-io,RMLTTC0005b,mismatch,0,1,True,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0005b
+full+compliance,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006b
+full+compliance,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006c
+full+compliance,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006d
+full+compliance,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006e
+full+compliance,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0001a
+full+compliance,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0003a
+full+compliance,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0003d
+full+compliance,rml-io-registry,RMLIOREGTC0003e,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0003e
+full+compliance,rml-io-registry,RMLIOREGTC0004a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004a
+full+compliance,rml-io-registry,RMLIOREGTC0004c,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004c
+full+compliance,rml-io-registry,RMLIOREGTC0004f,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004f
+full+compliance,rml-io-registry,RMLIOREGTC0004k,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004k
+full+compliance,rml-io-registry,RMLIOREGTC0004l,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004l
+full+compliance,rml-io-registry,RMLIOREGTC0004n,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004n
+full+compliance,rml-io-registry,RMLIOREGTC0004o,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004o
+full+compliance,rml-io-registry,RMLIOREGTC0004p,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004p
+full+compliance,rml-io-registry,RMLIOREGTC0004q,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004q
+full+compliance,rml-io-registry,RMLIOREGTC0004r,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004r
+full+compliance,rml-io-registry,RMLIOREGTC0004s,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004s
+full+compliance,rml-io-registry,RMLIOREGTC0004t,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004t
+full+compliance,rml-io-registry,RMLIOREGTC0004u,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004u
+full+compliance,rml-io-registry,RMLIOREGTC0004v,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004v
+full+compliance,rml-io-registry,RMLIOREGTC0004w,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004w
+full+compliance,rml-io-registry,RMLIOREGTC0004x,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004x
+full+compliance,rml-io-registry,RMLIOREGTC0004y,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004y
+full+compliance,rml-io-registry,RMLIOREGTC0004z,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0004z
+full+compliance,rml-io-registry,RMLIOREGTC0005a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005a
+full+compliance,rml-io-registry,RMLIOREGTC0005f,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005f
+full+compliance,rml-io-registry,RMLIOREGTC0005k,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005k
+full+compliance,rml-io-registry,RMLIOREGTC0005l,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005l
+full+compliance,rml-io-registry,RMLIOREGTC0005n,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005n
+full+compliance,rml-io-registry,RMLIOREGTC0005o,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005o
+full+compliance,rml-io-registry,RMLIOREGTC0005p,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005p
+full+compliance,rml-io-registry,RMLIOREGTC0005q,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005q
+full+compliance,rml-io-registry,RMLIOREGTC0005r,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005r
+full+compliance,rml-io-registry,RMLIOREGTC0005s,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005s
+full+compliance,rml-io-registry,RMLIOREGTC0005t,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005t
+full+compliance,rml-io-registry,RMLIOREGTC0005u,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005u
+full+compliance,rml-io-registry,RMLIOREGTC0005v,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005v
+full+compliance,rml-io-registry,RMLIOREGTC0005w,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005w
+full+compliance,rml-io-registry,RMLIOREGTC0005x,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005x
+full+compliance,rml-io-registry,RMLIOREGTC0005y,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005y
+full+compliance,rml-io-registry,RMLIOREGTC0005z,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0005z
+full+compliance,rml-io-registry,RMLIOREGTC0006a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006a
+full+compliance,rml-io-registry,RMLIOREGTC0006c,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006c
+full+compliance,rml-io-registry,RMLIOREGTC0006f,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006f
+full+compliance,rml-io-registry,RMLIOREGTC0006k,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006k
+full+compliance,rml-io-registry,RMLIOREGTC0006l,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006l
+full+compliance,rml-io-registry,RMLIOREGTC0006n,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006n
+full+compliance,rml-io-registry,RMLIOREGTC0006p,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006p
+full+compliance,rml-io-registry,RMLIOREGTC0006q,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006q
+full+compliance,rml-io-registry,RMLIOREGTC0006r,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006r
+full+compliance,rml-io-registry,RMLIOREGTC0006s,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006s
+full+compliance,rml-io-registry,RMLIOREGTC0006t,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006t
+full+compliance,rml-io-registry,RMLIOREGTC0006u,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006u
+full+compliance,rml-io-registry,RMLIOREGTC0006v,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006v
+full+compliance,rml-io-registry,RMLIOREGTC0006w,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006w
+full+compliance,rml-io-registry,RMLIOREGTC0006x,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006x
+full+compliance,rml-io-registry,RMLIOREGTC0006y,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006y
+full+compliance,rml-io-registry,RMLIOREGTC0006z,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0006z
+full+compliance,rml-io-registry,RMLIOREGTC0012c,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0012c
+full+compliance,rml-io-registry,RMLIOREGTC0012g,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0012g
+full+compliance,rml-lv,RMLLVTC0000a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0000a
+full+compliance,rml-lv,RMLLVTC0000b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0000b
+full+compliance,rml-lv,RMLLVTC0000c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0000c
+full+compliance,rml-lv,RMLLVTC0001b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0001b
+full+compliance,rml-lv,RMLLVTC0001c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0001c
+full+compliance,rml-lv,RMLLVTC0001d,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0001d
+full+compliance,rml-lv,RMLLVTC0002a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0002a
+full+compliance,rml-lv,RMLLVTC0002b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0002b
+full+compliance,rml-lv,RMLLVTC0002c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0002c
+full+compliance,rml-lv,RMLLVTC0003a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0003a
+full+compliance,rml-lv,RMLLVTC0003b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0003b
+full+compliance,rml-lv,RMLLVTC0003c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0003c
+full+compliance,rml-lv,RMLLVTC0004a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0004a
+full+compliance,rml-lv,RMLLVTC0004b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0004b
+full+compliance,rml-lv,RMLLVTC0004c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0004c
+full+compliance,rml-lv,RMLLVTC0004d,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0004d
+full+compliance,rml-lv,RMLLVTC0006a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0006a
+full+compliance,rml-lv,RMLLVTC0006b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0006b
+full+compliance,rml-lv,RMLLVTC0006c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0006c
+full+compliance,rml-lv,RMLLVTC0006d,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0006d
+full+compliance,rml-lv,RMLLVTC0006e,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0006e
+full+compliance,rml-lv,RMLLVTC0006f,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0006f
+full+compliance,rml-lv,RMLLVTC0007a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0007a
+full+compliance,rml-lv,RMLLVTC0007b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0007b
+full+compliance,rml-lv,RMLLVTC0007c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0007c
+full+compliance,rml-lv,RMLLVTC0010a,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010a
+full+compliance,rml-lv,RMLLVTC0010b,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010b
+full+compliance,rml-lv,RMLLVTC0010c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010c
+full+compliance,rml-lv,RMLLVTC0010d,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010d
+full+compliance,rml-lv,RMLLVTC0010e,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010e
+no-algorithm,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-Alt
+no-algorithm,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-Bag
+no-algorithm,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-List
+no-algorithm,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-Seq
+no-algorithm,rml-cc,RMLTC-CC-0002-Bag,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0002-Bag
+no-algorithm,rml-cc,RMLTC-CC-0002-List,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0002-List
+no-algorithm,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0003-EB
+no-algorithm,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0003-EL
+no-algorithm,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0003-EL-BN
+no-algorithm,rml-cc,RMLTC-CC-0003-EL-Named,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 22.,no-algorithm/rml-cc/RMLTC-CC-0003-EL-Named
+no-algorithm,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0003-NELb
+no-algorithm,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-algorithm/rml-cc/RMLTC-CC-0004-SM1
+no-algorithm,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-algorithm/rml-cc/RMLTC-CC-0004-SM2
+no-algorithm,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-algorithm/rml-cc/RMLTC-CC-0004-SM4
+no-algorithm,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-algorithm/rml-cc/RMLTC-CC-0004-SM5
+no-algorithm,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,no-algorithm/rml-cc/RMLTC-CC-0005-App1
+no-algorithm,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-cc/RMLTC-CC-0005-Car1
+no-algorithm,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0006-IT0
+no-algorithm,rml-cc,RMLTC-CC-0006-IT1,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0006-IT1
+no-algorithm,rml-cc,RMLTC-CC-0006-IT2,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-cc/RMLTC-CC-0006-IT2
+no-algorithm,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0006-IT3
+no-algorithm,rml-cc,RMLTC-CC-0006-IT4,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0006-IT4
+no-algorithm,rml-cc,RMLTC-CC-0006-IT5,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-cc/RMLTC-CC-0006-IT5
+no-algorithm,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,no-algorithm/rml-cc/RMLTC-CC-0007-NES
+no-algorithm,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0008-ROMa
+no-algorithm,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0008-ROMb
+no-algorithm,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,no-algorithm/rml-cc/RMLTC-CC-0010-Lista
+no-algorithm,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0010-Listb
+no-algorithm,rml-core,RMLTC0000-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0000-JSON
+no-algorithm,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0001b-JSON
+no-algorithm,rml-core,RMLTC0002a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0002a-JSON
+no-algorithm,rml-core,RMLTC0002b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0002b-JSON
+no-algorithm,rml-core,RMLTC0003c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0003c-JSON
+no-algorithm,rml-core,RMLTC0004a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0004a-JSON
+no-algorithm,rml-core,RMLTC0005a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0005a-JSON
+no-algorithm,rml-core,RMLTC0006a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0006a-JSON
+no-algorithm,rml-core,RMLTC0007a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0007a-JSON
+no-algorithm,rml-core,RMLTC0007b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0007b-JSON
+no-algorithm,rml-core,RMLTC0007c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0007c-JSON
+no-algorithm,rml-core,RMLTC0007e-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0007e-JSON
+no-algorithm,rml-core,RMLTC0007f-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0007f-JSON
+no-algorithm,rml-core,RMLTC0007g-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0007g-JSON
+no-algorithm,rml-core,RMLTC0008a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0008a-JSON
+no-algorithm,rml-core,RMLTC0008b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0008b-JSON
+no-algorithm,rml-core,RMLTC0008c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0008c-JSON
+no-algorithm,rml-core,RMLTC0009a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0009a-JSON
+no-algorithm,rml-core,RMLTC0009b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0009b-JSON
+no-algorithm,rml-core,RMLTC0010a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0010a-JSON
+no-algorithm,rml-core,RMLTC0010b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0010b-JSON
+no-algorithm,rml-core,RMLTC0010c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0010c-JSON
+no-algorithm,rml-core,RMLTC0011b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0011b-JSON
+no-algorithm,rml-core,RMLTC0012a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0012a-JSON
+no-algorithm,rml-core,RMLTC0012b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0012b-JSON
+no-algorithm,rml-core,RMLTC0012e-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0012e-JSON
+no-algorithm,rml-core,RMLTC0013a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0013a-JSON
+no-algorithm,rml-core,RMLTC0015a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0015a-JSON
+no-algorithm,rml-core,RMLTC0019a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0019a-JSON
+no-algorithm,rml-core,RMLTC0020a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0020a-JSON
+no-algorithm,rml-core,RMLTC0021a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0021a-JSON
+no-algorithm,rml-core,RMLTC0022a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0022a-JSON
+no-algorithm,rml-core,RMLTC0022b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0022b-JSON
+no-algorithm,rml-core,RMLTC0022c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0022c-JSON
+no-algorithm,rml-core,RMLTC0022d-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0022d-JSON
+no-algorithm,rml-core,RMLTC0022e-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0022e-JSON
+no-algorithm,rml-core,RMLTC0023f-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0023f-JSON
+no-algorithm,rml-core,RMLTC0025a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0025a-JSON
+no-algorithm,rml-core,RMLTC0025c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0025c-JSON
+no-algorithm,rml-core,RMLTC0026a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0026a-JSON
+no-algorithm,rml-core,RMLTC0026b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0026b-JSON
+no-algorithm,rml-core,RMLTC0026c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0026c-JSON
+no-algorithm,rml-core,RMLTC0026d-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0026d-JSON
+no-algorithm,rml-core,RMLTC0027a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0027a-JSON
+no-algorithm,rml-core,RMLTC0027b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0027b-JSON
+no-algorithm,rml-core,RMLTC0027c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0027c-JSON
+no-algorithm,rml-core,RMLTC0028a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0028a-JSON
+no-algorithm,rml-core,RMLTC0028b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0028b-JSON
+no-algorithm,rml-core,RMLTC0028c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0028c-JSON
+no-algorithm,rml-core,RMLTC0029a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0029a-JSON
+no-algorithm,rml-core,RMLTC0030a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030a-JSON
+no-algorithm,rml-core,RMLTC0030b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030b-JSON
+no-algorithm,rml-core,RMLTC0030c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030c-JSON
+no-algorithm,rml-core,RMLTC0030d-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030d-JSON
+no-algorithm,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030e-JSON
+no-algorithm,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030f-JSON
+no-algorithm,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031a-JSON
+no-algorithm,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031b-JSON
+no-algorithm,rml-core,RMLTC0031c-JSON,mismatch,0,0,False,Generated RDF has 18 triples. Reference has 18.,no-algorithm/rml-core/RMLTC0031c-JSON
+no-algorithm,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-algorithm/rml-core/RMLTC0032a
+no-algorithm,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-algorithm/rml-core/RMLTC0032d
+no-algorithm,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0033a-JSON
+no-algorithm,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0001-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0002-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,no-algorithm/rml-fnml/RMLFNMLTC0003-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0004-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0005-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0005-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-algorithm/rml-fnml/RMLFNMLTC0007-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-algorithm/rml-fnml/RMLFNMLTC0008-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0011-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-algorithm/rml-fnml/RMLFNMLTC0021-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0031-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-algorithm/rml-fnml/RMLFNMLTC0032-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0041-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,no-algorithm/rml-fnml/RMLFNMLTC0051-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,no-algorithm/rml-fnml/RMLFNMLTC0061-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-algorithm/rml-fnml/RMLFNMLTC0071-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-algorithm/rml-fnml/RMLFNMLTC0081-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0200
+no-algorithm,rml-io,RMLSTC0001a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0001a
+no-algorithm,rml-io,RMLSTC0001b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0001b
+no-algorithm,rml-io,RMLSTC0002b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0002b
+no-algorithm,rml-io,RMLSTC0002c,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0002c
+no-algorithm,rml-io,RMLSTC0002d,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0002d
+no-algorithm,rml-io,RMLSTC0002e,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0002e
+no-algorithm,rml-io,RMLSTC0003,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 22.,no-algorithm/rml-io/RMLSTC0003
+no-algorithm,rml-io,RMLSTC0004a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0004a
+no-algorithm,rml-io,RMLSTC0004b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0004b
+no-algorithm,rml-io,RMLSTC0004c,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0004c
+no-algorithm,rml-io,RMLSTC0006a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0006a
+no-algorithm,rml-io,RMLSTC0006b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0006b
+no-algorithm,rml-io,RMLSTC0007a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0007a
+no-algorithm,rml-io,RMLSTC0007b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0007b
+no-algorithm,rml-io,RMLSTC0007c,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0007c
+no-algorithm,rml-io,RMLSTC0007d,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0007d
+no-algorithm,rml-io,RMLSTC0008a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0008a
+no-algorithm,rml-io,RMLSTC0008b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0008b
+no-algorithm,rml-io,RMLSTC0011a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0011a
+no-algorithm,rml-io,RMLSTC0011b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0011b
+no-algorithm,rml-io,RMLSTC0011c,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0011c
+no-algorithm,rml-io,RMLSTC0011d,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0011d
+no-algorithm,rml-io,RMLSTC0011e,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0011e
+no-algorithm,rml-io,RMLSTC0012a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0012a
+no-algorithm,rml-io,RMLSTC0012b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0012b
+no-algorithm,rml-io,RMLSTC0012c,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0012c
+no-algorithm,rml-io,RMLSTC0012d,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0012d
+no-algorithm,rml-io,RMLSTC0012e,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0012e
+no-algorithm,rml-io,RMLTTC0001a,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0001a
+no-algorithm,rml-io,RMLTTC0001b,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0001b
+no-algorithm,rml-io,RMLTTC0001c,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0001c
+no-algorithm,rml-io,RMLTTC0001d,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0001d
+no-algorithm,rml-io,RMLTTC0001e,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0001e
+no-algorithm,rml-io,RMLTTC0001f,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0001f
+no-algorithm,rml-io,RMLTTC0002a,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002a
+no-algorithm,rml-io,RMLTTC0002b,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002b
+no-algorithm,rml-io,RMLTTC0002c,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002c
+no-algorithm,rml-io,RMLTTC0002d,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002d
+no-algorithm,rml-io,RMLTTC0002e,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002e
+no-algorithm,rml-io,RMLTTC0002f,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002f
+no-algorithm,rml-io,RMLTTC0002g,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002g
+no-algorithm,rml-io,RMLTTC0002h,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002h
+no-algorithm,rml-io,RMLTTC0002i,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002i
+no-algorithm,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-algorithm/rml-io/RMLTTC0002j
+no-algorithm,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-algorithm/rml-io/RMLTTC0002k
+no-algorithm,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-algorithm/rml-io/RMLTTC0002l
+no-algorithm,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-algorithm/rml-io/RMLTTC0002m
+no-algorithm,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-algorithm/rml-io/RMLTTC0002n
+no-algorithm,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-algorithm/rml-io/RMLTTC0002o
+no-algorithm,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-algorithm/rml-io/RMLTTC0002p
+no-algorithm,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-algorithm/rml-io/RMLTTC0002q
+no-algorithm,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0002r
+no-algorithm,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 48.,no-algorithm/rml-io/RMLTTC0003a
+no-algorithm,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004a
+no-algorithm,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004b
+no-algorithm,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004c
+no-algorithm,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004e
+no-algorithm,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004f
+no-algorithm,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004g
+no-algorithm,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0005a
+no-algorithm,rml-io,RMLTTC0005b,mismatch,0,1,True,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0005b
+no-algorithm,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006b
+no-algorithm,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006c
+no-algorithm,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006d
+no-algorithm,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006e
+no-algorithm,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0001a
+no-algorithm,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0003a
+no-algorithm,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0003d
+no-algorithm,rml-io-registry,RMLIOREGTC0003e,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0003e
+no-algorithm,rml-io-registry,RMLIOREGTC0004a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004a
+no-algorithm,rml-io-registry,RMLIOREGTC0004c,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004c
+no-algorithm,rml-io-registry,RMLIOREGTC0004f,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004f
+no-algorithm,rml-io-registry,RMLIOREGTC0004k,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004k
+no-algorithm,rml-io-registry,RMLIOREGTC0004l,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004l
+no-algorithm,rml-io-registry,RMLIOREGTC0004n,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004n
+no-algorithm,rml-io-registry,RMLIOREGTC0004o,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004o
+no-algorithm,rml-io-registry,RMLIOREGTC0004p,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004p
+no-algorithm,rml-io-registry,RMLIOREGTC0004q,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004q
+no-algorithm,rml-io-registry,RMLIOREGTC0004r,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004r
+no-algorithm,rml-io-registry,RMLIOREGTC0004s,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004s
+no-algorithm,rml-io-registry,RMLIOREGTC0004t,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004t
+no-algorithm,rml-io-registry,RMLIOREGTC0004u,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004u
+no-algorithm,rml-io-registry,RMLIOREGTC0004v,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004v
+no-algorithm,rml-io-registry,RMLIOREGTC0004w,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004w
+no-algorithm,rml-io-registry,RMLIOREGTC0004x,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004x
+no-algorithm,rml-io-registry,RMLIOREGTC0004y,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004y
+no-algorithm,rml-io-registry,RMLIOREGTC0004z,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0004z
+no-algorithm,rml-io-registry,RMLIOREGTC0005a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005a
+no-algorithm,rml-io-registry,RMLIOREGTC0005f,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005f
+no-algorithm,rml-io-registry,RMLIOREGTC0005k,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005k
+no-algorithm,rml-io-registry,RMLIOREGTC0005l,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005l
+no-algorithm,rml-io-registry,RMLIOREGTC0005n,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005n
+no-algorithm,rml-io-registry,RMLIOREGTC0005o,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005o
+no-algorithm,rml-io-registry,RMLIOREGTC0005p,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005p
+no-algorithm,rml-io-registry,RMLIOREGTC0005q,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005q
+no-algorithm,rml-io-registry,RMLIOREGTC0005r,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005r
+no-algorithm,rml-io-registry,RMLIOREGTC0005s,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005s
+no-algorithm,rml-io-registry,RMLIOREGTC0005t,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005t
+no-algorithm,rml-io-registry,RMLIOREGTC0005u,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005u
+no-algorithm,rml-io-registry,RMLIOREGTC0005v,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005v
+no-algorithm,rml-io-registry,RMLIOREGTC0005w,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005w
+no-algorithm,rml-io-registry,RMLIOREGTC0005x,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005x
+no-algorithm,rml-io-registry,RMLIOREGTC0005y,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005y
+no-algorithm,rml-io-registry,RMLIOREGTC0005z,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0005z
+no-algorithm,rml-io-registry,RMLIOREGTC0006a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006a
+no-algorithm,rml-io-registry,RMLIOREGTC0006c,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006c
+no-algorithm,rml-io-registry,RMLIOREGTC0006f,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006f
+no-algorithm,rml-io-registry,RMLIOREGTC0006k,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006k
+no-algorithm,rml-io-registry,RMLIOREGTC0006l,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006l
+no-algorithm,rml-io-registry,RMLIOREGTC0006n,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006n
+no-algorithm,rml-io-registry,RMLIOREGTC0006p,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006p
+no-algorithm,rml-io-registry,RMLIOREGTC0006q,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006q
+no-algorithm,rml-io-registry,RMLIOREGTC0006r,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006r
+no-algorithm,rml-io-registry,RMLIOREGTC0006s,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006s
+no-algorithm,rml-io-registry,RMLIOREGTC0006t,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006t
+no-algorithm,rml-io-registry,RMLIOREGTC0006u,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006u
+no-algorithm,rml-io-registry,RMLIOREGTC0006v,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006v
+no-algorithm,rml-io-registry,RMLIOREGTC0006w,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006w
+no-algorithm,rml-io-registry,RMLIOREGTC0006x,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006x
+no-algorithm,rml-io-registry,RMLIOREGTC0006y,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006y
+no-algorithm,rml-io-registry,RMLIOREGTC0006z,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0006z
+no-algorithm,rml-io-registry,RMLIOREGTC0012c,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0012c
+no-algorithm,rml-io-registry,RMLIOREGTC0012g,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0012g
+no-algorithm,rml-lv,RMLLVTC0000a,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0000a
+no-algorithm,rml-lv,RMLLVTC0000b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0000b
+no-algorithm,rml-lv,RMLLVTC0000c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0000c
+no-algorithm,rml-lv,RMLLVTC0001b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0001b
+no-algorithm,rml-lv,RMLLVTC0001c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0001c
+no-algorithm,rml-lv,RMLLVTC0001d,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0001d
+no-algorithm,rml-lv,RMLLVTC0002a,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0002a
+no-algorithm,rml-lv,RMLLVTC0002b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0002b
+no-algorithm,rml-lv,RMLLVTC0002c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0002c
+no-algorithm,rml-lv,RMLLVTC0003a,translation_error,1,0,,See stderr.log,no-algorithm/rml-lv/RMLLVTC0003a
+no-algorithm,rml-lv,RMLLVTC0003b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0003b
+no-algorithm,rml-lv,RMLLVTC0003c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0003c
+no-algorithm,rml-lv,RMLLVTC0004a,translation_error,1,0,,See stderr.log,no-algorithm/rml-lv/RMLLVTC0004a
+no-algorithm,rml-lv,RMLLVTC0004b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0004b
+no-algorithm,rml-lv,RMLLVTC0004c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0004c
+no-algorithm,rml-lv,RMLLVTC0004d,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0004d
+no-algorithm,rml-lv,RMLLVTC0006a,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0006a
+no-algorithm,rml-lv,RMLLVTC0006b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0006b
+no-algorithm,rml-lv,RMLLVTC0006c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0006c
+no-algorithm,rml-lv,RMLLVTC0006d,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0006d
+no-algorithm,rml-lv,RMLLVTC0006e,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0006e
+no-algorithm,rml-lv,RMLLVTC0006f,translation_error,1,0,,See stderr.log,no-algorithm/rml-lv/RMLLVTC0006f
+no-algorithm,rml-lv,RMLLVTC0007a,translation_error,1,0,,See stderr.log,no-algorithm/rml-lv/RMLLVTC0007a
+no-algorithm,rml-lv,RMLLVTC0007b,translation_error,1,0,,See stderr.log,no-algorithm/rml-lv/RMLLVTC0007b
+no-algorithm,rml-lv,RMLLVTC0007c,translation_error,1,0,,See stderr.log,no-algorithm/rml-lv/RMLLVTC0007c
+no-algorithm,rml-lv,RMLLVTC0010a,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010a
+no-algorithm,rml-lv,RMLLVTC0010b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010b
+no-algorithm,rml-lv,RMLLVTC0010c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010c
+no-algorithm,rml-lv,RMLLVTC0010d,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010d
+no-algorithm,rml-lv,RMLLVTC0010e,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010e
+no-grammar,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-Alt
+no-grammar,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-Bag
+no-grammar,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-List
+no-grammar,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-Seq
+no-grammar,rml-cc,RMLTC-CC-0002-Bag,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0002-Bag
+no-grammar,rml-cc,RMLTC-CC-0002-List,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0002-List
+no-grammar,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0003-EB
+no-grammar,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0003-EL
+no-grammar,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0003-EL-BN
+no-grammar,rml-cc,RMLTC-CC-0003-EL-Named,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 22.,no-grammar/rml-cc/RMLTC-CC-0003-EL-Named
+no-grammar,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0003-NELb
+no-grammar,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-grammar/rml-cc/RMLTC-CC-0004-SM1
+no-grammar,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-grammar/rml-cc/RMLTC-CC-0004-SM2
+no-grammar,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-grammar/rml-cc/RMLTC-CC-0004-SM4
+no-grammar,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-grammar/rml-cc/RMLTC-CC-0004-SM5
+no-grammar,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,no-grammar/rml-cc/RMLTC-CC-0005-App1
+no-grammar,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-cc/RMLTC-CC-0005-Car1
+no-grammar,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0006-IT0
+no-grammar,rml-cc,RMLTC-CC-0006-IT1,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0006-IT1
+no-grammar,rml-cc,RMLTC-CC-0006-IT2,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-cc/RMLTC-CC-0006-IT2
+no-grammar,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0006-IT3
+no-grammar,rml-cc,RMLTC-CC-0006-IT4,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0006-IT4
+no-grammar,rml-cc,RMLTC-CC-0006-IT5,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-cc/RMLTC-CC-0006-IT5
+no-grammar,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,no-grammar/rml-cc/RMLTC-CC-0007-NES
+no-grammar,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0008-ROMa
+no-grammar,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0008-ROMb
+no-grammar,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,no-grammar/rml-cc/RMLTC-CC-0010-Lista
+no-grammar,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0010-Listb
+no-grammar,rml-core,RMLTC0000-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0000-JSON
+no-grammar,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0001b-JSON
+no-grammar,rml-core,RMLTC0002a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0002a-JSON
+no-grammar,rml-core,RMLTC0002b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0002b-JSON
+no-grammar,rml-core,RMLTC0003c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0003c-JSON
+no-grammar,rml-core,RMLTC0004a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0004a-JSON
+no-grammar,rml-core,RMLTC0005a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0005a-JSON
+no-grammar,rml-core,RMLTC0006a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0006a-JSON
+no-grammar,rml-core,RMLTC0007a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0007a-JSON
+no-grammar,rml-core,RMLTC0007b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0007b-JSON
+no-grammar,rml-core,RMLTC0007c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0007c-JSON
+no-grammar,rml-core,RMLTC0007e-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0007e-JSON
+no-grammar,rml-core,RMLTC0007f-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0007f-JSON
+no-grammar,rml-core,RMLTC0007g-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0007g-JSON
+no-grammar,rml-core,RMLTC0008a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0008a-JSON
+no-grammar,rml-core,RMLTC0008b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0008b-JSON
+no-grammar,rml-core,RMLTC0008c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0008c-JSON
+no-grammar,rml-core,RMLTC0009a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0009a-JSON
+no-grammar,rml-core,RMLTC0009b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0009b-JSON
+no-grammar,rml-core,RMLTC0010a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0010a-JSON
+no-grammar,rml-core,RMLTC0010b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0010b-JSON
+no-grammar,rml-core,RMLTC0010c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0010c-JSON
+no-grammar,rml-core,RMLTC0011b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0011b-JSON
+no-grammar,rml-core,RMLTC0012a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0012a-JSON
+no-grammar,rml-core,RMLTC0012b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0012b-JSON
+no-grammar,rml-core,RMLTC0012e-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0012e-JSON
+no-grammar,rml-core,RMLTC0013a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0013a-JSON
+no-grammar,rml-core,RMLTC0015a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0015a-JSON
+no-grammar,rml-core,RMLTC0019a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0019a-JSON
+no-grammar,rml-core,RMLTC0020a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0020a-JSON
+no-grammar,rml-core,RMLTC0021a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0021a-JSON
+no-grammar,rml-core,RMLTC0022a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0022a-JSON
+no-grammar,rml-core,RMLTC0022b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0022b-JSON
+no-grammar,rml-core,RMLTC0022c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0022c-JSON
+no-grammar,rml-core,RMLTC0022d-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0022d-JSON
+no-grammar,rml-core,RMLTC0022e-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0022e-JSON
+no-grammar,rml-core,RMLTC0023f-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0023f-JSON
+no-grammar,rml-core,RMLTC0025a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0025a-JSON
+no-grammar,rml-core,RMLTC0025c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0025c-JSON
+no-grammar,rml-core,RMLTC0026a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0026a-JSON
+no-grammar,rml-core,RMLTC0026b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0026b-JSON
+no-grammar,rml-core,RMLTC0026c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0026c-JSON
+no-grammar,rml-core,RMLTC0026d-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0026d-JSON
+no-grammar,rml-core,RMLTC0027a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0027a-JSON
+no-grammar,rml-core,RMLTC0027b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0027b-JSON
+no-grammar,rml-core,RMLTC0027c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0027c-JSON
+no-grammar,rml-core,RMLTC0028a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0028a-JSON
+no-grammar,rml-core,RMLTC0028b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0028b-JSON
+no-grammar,rml-core,RMLTC0028c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0028c-JSON
+no-grammar,rml-core,RMLTC0029a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0029a-JSON
+no-grammar,rml-core,RMLTC0030a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030a-JSON
+no-grammar,rml-core,RMLTC0030b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030b-JSON
+no-grammar,rml-core,RMLTC0030c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030c-JSON
+no-grammar,rml-core,RMLTC0030d-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030d-JSON
+no-grammar,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030e-JSON
+no-grammar,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030f-JSON
+no-grammar,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031a-JSON
+no-grammar,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031b-JSON
+no-grammar,rml-core,RMLTC0031c-JSON,mismatch,0,0,False,Generated RDF has 18 triples. Reference has 18.,no-grammar/rml-core/RMLTC0031c-JSON
+no-grammar,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-grammar/rml-core/RMLTC0032a
+no-grammar,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-grammar/rml-core/RMLTC0032d
+no-grammar,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0033a-JSON
+no-grammar,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0001-CSV
+no-grammar,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0002-CSV
+no-grammar,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,no-grammar/rml-fnml/RMLFNMLTC0003-CSV
+no-grammar,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0004-CSV
+no-grammar,rml-fnml,RMLFNMLTC0005-CSV,translation_error,1,0,,See stderr.log,no-grammar/rml-fnml/RMLFNMLTC0005-CSV
+no-grammar,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-grammar/rml-fnml/RMLFNMLTC0007-CSV
+no-grammar,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-grammar/rml-fnml/RMLFNMLTC0008-CSV
+no-grammar,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0011-CSV
+no-grammar,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-grammar/rml-fnml/RMLFNMLTC0021-CSV
+no-grammar,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0031-CSV
+no-grammar,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-grammar/rml-fnml/RMLFNMLTC0032-CSV
+no-grammar,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0041-CSV
+no-grammar,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,no-grammar/rml-fnml/RMLFNMLTC0051-CSV
+no-grammar,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,no-grammar/rml-fnml/RMLFNMLTC0061-CSV
+no-grammar,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-grammar/rml-fnml/RMLFNMLTC0071-CSV
+no-grammar,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-grammar/rml-fnml/RMLFNMLTC0081-CSV
+no-grammar,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0200
+no-grammar,rml-io,RMLSTC0001a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0001a
+no-grammar,rml-io,RMLSTC0001b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0001b
+no-grammar,rml-io,RMLSTC0002b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0002b
+no-grammar,rml-io,RMLSTC0002c,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0002c
+no-grammar,rml-io,RMLSTC0002d,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0002d
+no-grammar,rml-io,RMLSTC0002e,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0002e
+no-grammar,rml-io,RMLSTC0003,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 22.,no-grammar/rml-io/RMLSTC0003
+no-grammar,rml-io,RMLSTC0004a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0004a
+no-grammar,rml-io,RMLSTC0004b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0004b
+no-grammar,rml-io,RMLSTC0004c,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0004c
+no-grammar,rml-io,RMLSTC0006a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0006a
+no-grammar,rml-io,RMLSTC0006b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0006b
+no-grammar,rml-io,RMLSTC0007a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0007a
+no-grammar,rml-io,RMLSTC0007b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0007b
+no-grammar,rml-io,RMLSTC0007c,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0007c
+no-grammar,rml-io,RMLSTC0007d,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0007d
+no-grammar,rml-io,RMLSTC0008a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0008a
+no-grammar,rml-io,RMLSTC0008b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0008b
+no-grammar,rml-io,RMLSTC0011a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0011a
+no-grammar,rml-io,RMLSTC0011b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0011b
+no-grammar,rml-io,RMLSTC0011c,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0011c
+no-grammar,rml-io,RMLSTC0011d,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0011d
+no-grammar,rml-io,RMLSTC0011e,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0011e
+no-grammar,rml-io,RMLSTC0012a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0012a
+no-grammar,rml-io,RMLSTC0012b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0012b
+no-grammar,rml-io,RMLSTC0012c,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0012c
+no-grammar,rml-io,RMLSTC0012d,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0012d
+no-grammar,rml-io,RMLSTC0012e,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0012e
+no-grammar,rml-io,RMLTTC0001a,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0001a
+no-grammar,rml-io,RMLTTC0001b,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0001b
+no-grammar,rml-io,RMLTTC0001c,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0001c
+no-grammar,rml-io,RMLTTC0001d,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0001d
+no-grammar,rml-io,RMLTTC0001e,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0001e
+no-grammar,rml-io,RMLTTC0001f,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0001f
+no-grammar,rml-io,RMLTTC0002a,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002a
+no-grammar,rml-io,RMLTTC0002b,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002b
+no-grammar,rml-io,RMLTTC0002c,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002c
+no-grammar,rml-io,RMLTTC0002d,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002d
+no-grammar,rml-io,RMLTTC0002e,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002e
+no-grammar,rml-io,RMLTTC0002f,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002f
+no-grammar,rml-io,RMLTTC0002g,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002g
+no-grammar,rml-io,RMLTTC0002h,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002h
+no-grammar,rml-io,RMLTTC0002i,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002i
+no-grammar,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-grammar/rml-io/RMLTTC0002j
+no-grammar,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-grammar/rml-io/RMLTTC0002k
+no-grammar,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-grammar/rml-io/RMLTTC0002l
+no-grammar,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-grammar/rml-io/RMLTTC0002m
+no-grammar,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-grammar/rml-io/RMLTTC0002n
+no-grammar,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-grammar/rml-io/RMLTTC0002o
+no-grammar,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-grammar/rml-io/RMLTTC0002p
+no-grammar,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-grammar/rml-io/RMLTTC0002q
+no-grammar,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0002r
+no-grammar,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 48.,no-grammar/rml-io/RMLTTC0003a
+no-grammar,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004a
+no-grammar,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004b
+no-grammar,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004c
+no-grammar,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004e
+no-grammar,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004f
+no-grammar,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004g
+no-grammar,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0005a
+no-grammar,rml-io,RMLTTC0005b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0005b
+no-grammar,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006b
+no-grammar,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006c
+no-grammar,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006d
+no-grammar,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006e
+no-grammar,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0001a
+no-grammar,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0003a
+no-grammar,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0003d
+no-grammar,rml-io-registry,RMLIOREGTC0003e,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0003e
+no-grammar,rml-io-registry,RMLIOREGTC0004a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004a
+no-grammar,rml-io-registry,RMLIOREGTC0004c,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004c
+no-grammar,rml-io-registry,RMLIOREGTC0004f,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004f
+no-grammar,rml-io-registry,RMLIOREGTC0004k,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004k
+no-grammar,rml-io-registry,RMLIOREGTC0004l,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004l
+no-grammar,rml-io-registry,RMLIOREGTC0004n,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004n
+no-grammar,rml-io-registry,RMLIOREGTC0004o,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004o
+no-grammar,rml-io-registry,RMLIOREGTC0004p,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004p
+no-grammar,rml-io-registry,RMLIOREGTC0004q,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004q
+no-grammar,rml-io-registry,RMLIOREGTC0004r,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004r
+no-grammar,rml-io-registry,RMLIOREGTC0004s,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004s
+no-grammar,rml-io-registry,RMLIOREGTC0004t,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004t
+no-grammar,rml-io-registry,RMLIOREGTC0004u,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004u
+no-grammar,rml-io-registry,RMLIOREGTC0004v,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004v
+no-grammar,rml-io-registry,RMLIOREGTC0004w,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004w
+no-grammar,rml-io-registry,RMLIOREGTC0004x,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004x
+no-grammar,rml-io-registry,RMLIOREGTC0004y,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004y
+no-grammar,rml-io-registry,RMLIOREGTC0004z,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0004z
+no-grammar,rml-io-registry,RMLIOREGTC0005a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005a
+no-grammar,rml-io-registry,RMLIOREGTC0005f,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005f
+no-grammar,rml-io-registry,RMLIOREGTC0005k,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005k
+no-grammar,rml-io-registry,RMLIOREGTC0005l,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005l
+no-grammar,rml-io-registry,RMLIOREGTC0005n,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005n
+no-grammar,rml-io-registry,RMLIOREGTC0005o,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005o
+no-grammar,rml-io-registry,RMLIOREGTC0005p,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005p
+no-grammar,rml-io-registry,RMLIOREGTC0005q,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005q
+no-grammar,rml-io-registry,RMLIOREGTC0005r,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005r
+no-grammar,rml-io-registry,RMLIOREGTC0005s,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005s
+no-grammar,rml-io-registry,RMLIOREGTC0005t,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005t
+no-grammar,rml-io-registry,RMLIOREGTC0005u,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005u
+no-grammar,rml-io-registry,RMLIOREGTC0005v,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005v
+no-grammar,rml-io-registry,RMLIOREGTC0005w,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005w
+no-grammar,rml-io-registry,RMLIOREGTC0005x,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005x
+no-grammar,rml-io-registry,RMLIOREGTC0005y,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005y
+no-grammar,rml-io-registry,RMLIOREGTC0005z,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0005z
+no-grammar,rml-io-registry,RMLIOREGTC0006a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006a
+no-grammar,rml-io-registry,RMLIOREGTC0006c,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006c
+no-grammar,rml-io-registry,RMLIOREGTC0006f,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006f
+no-grammar,rml-io-registry,RMLIOREGTC0006k,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006k
+no-grammar,rml-io-registry,RMLIOREGTC0006l,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006l
+no-grammar,rml-io-registry,RMLIOREGTC0006n,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006n
+no-grammar,rml-io-registry,RMLIOREGTC0006p,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006p
+no-grammar,rml-io-registry,RMLIOREGTC0006q,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006q
+no-grammar,rml-io-registry,RMLIOREGTC0006r,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006r
+no-grammar,rml-io-registry,RMLIOREGTC0006s,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006s
+no-grammar,rml-io-registry,RMLIOREGTC0006t,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006t
+no-grammar,rml-io-registry,RMLIOREGTC0006u,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006u
+no-grammar,rml-io-registry,RMLIOREGTC0006v,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006v
+no-grammar,rml-io-registry,RMLIOREGTC0006w,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006w
+no-grammar,rml-io-registry,RMLIOREGTC0006x,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006x
+no-grammar,rml-io-registry,RMLIOREGTC0006y,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006y
+no-grammar,rml-io-registry,RMLIOREGTC0006z,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0006z
+no-grammar,rml-io-registry,RMLIOREGTC0012c,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0012c
+no-grammar,rml-io-registry,RMLIOREGTC0012g,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0012g
+no-grammar,rml-lv,RMLLVTC0000a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0000a
+no-grammar,rml-lv,RMLLVTC0000b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0000b
+no-grammar,rml-lv,RMLLVTC0000c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0000c
+no-grammar,rml-lv,RMLLVTC0001b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0001b
+no-grammar,rml-lv,RMLLVTC0001c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0001c
+no-grammar,rml-lv,RMLLVTC0001d,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0001d
+no-grammar,rml-lv,RMLLVTC0002a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0002a
+no-grammar,rml-lv,RMLLVTC0002b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0002b
+no-grammar,rml-lv,RMLLVTC0002c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0002c
+no-grammar,rml-lv,RMLLVTC0003a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0003a
+no-grammar,rml-lv,RMLLVTC0003b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0003b
+no-grammar,rml-lv,RMLLVTC0003c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0003c
+no-grammar,rml-lv,RMLLVTC0004a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0004a
+no-grammar,rml-lv,RMLLVTC0004b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0004b
+no-grammar,rml-lv,RMLLVTC0004c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0004c
+no-grammar,rml-lv,RMLLVTC0004d,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0004d
+no-grammar,rml-lv,RMLLVTC0006a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0006a
+no-grammar,rml-lv,RMLLVTC0006b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0006b
+no-grammar,rml-lv,RMLLVTC0006c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0006c
+no-grammar,rml-lv,RMLLVTC0006d,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0006d
+no-grammar,rml-lv,RMLLVTC0006e,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0006e
+no-grammar,rml-lv,RMLLVTC0006f,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0006f
+no-grammar,rml-lv,RMLLVTC0007a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0007a
+no-grammar,rml-lv,RMLLVTC0007b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0007b
+no-grammar,rml-lv,RMLLVTC0007c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0007c
+no-grammar,rml-lv,RMLLVTC0010a,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0010a
+no-grammar,rml-lv,RMLLVTC0010b,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0010b
+no-grammar,rml-lv,RMLLVTC0010c,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0010c
+no-grammar,rml-lv,RMLLVTC0010d,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0010d
+no-grammar,rml-lv,RMLLVTC0010e,normalized,0,0,False,,no-grammar/rml-lv/RMLLVTC0010e
