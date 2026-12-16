@@ -1,1 +1,20 @@
-    Finished `release` profile [optimized] target(s) in 0.02s
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded aho-corasick v1.1.5
+  Downloaded regex v1.13.2
+  Downloaded regex-syntax v0.8.12
+  Downloaded regex-automata v0.4.19
+   Compiling memchr v2.8.4
+   Compiling foldhash v0.2.0
+   Compiling regex-syntax v0.8.12
+   Compiling arraydeque v0.5.1
+   Compiling oxiri v0.2.11
+   Compiling oxilangtag v0.1.6
+   Compiling hashbrown v0.17.2
+   Compiling aho-corasick v1.1.5
+   Compiling hashlink v0.12.3
+   Compiling yaml-rust2 v0.13.2
+   Compiling regex-automata v0.4.19
+   Compiling regex v1.13.2
+   Compiling yarrrml-translator v0.1.0 (no-grammar/translator)
+    Finished `release` profile [optimized] target(s) in 25.94s

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pyoxigraph==0.5.13"]
+# dependencies = ["rdflib==7.6.0"]
 # ///
 """Run the four YARRRML translators against the local RML coverage suite."""
 
 import argparse
-from collections import Counter, defaultdict
+from collections import Counter
 import csv
 from datetime import datetime
 import math
@@ -15,9 +15,10 @@ import re
 import subprocess
 import sys
 
-from pyoxigraph import (
-    BlankNode, CanonicalizationAlgorithm, Dataset, NamedNode, Quad, RdfFormat, parse,
-)
+from rdflib import Graph
+from rdflib.compare import isomorphic
+
+from rml_compare import canonical
 
 
 ROOT = Path(__file__).resolve().parent
@@ -31,97 +32,14 @@ BINARY = "yarrrml-translator"
 BASE_IRI = re.compile(r"^\*\*Default Base IRI\*\*:\s+(\S+)$", re.MULTILINE)
 WARNING = re.compile(rb"^warning:", re.MULTILINE | re.IGNORECASE)
 EXPECT_WARNING = re.compile(r"^\*\*Warning expected\?\*\*\s+(Yes|No)$", re.MULTILINE)
-RDF_TYPE = NamedNode("http://www.w3.org/1999/02/22-rdf-syntax-ns#type")
 STATUSES = (
     "exact", "normalized", "mismatch", "translation_error", "invalid_turtle",
     "invalid_fixture", "timeout", "build_error",
 )
 
 
-def rml(name):
-    return NamedNode(f"http://w3id.org/rml/{name}")
-
-
 def turtle(data, base):
-    return Dataset(parse(input=data, format=RdfFormat.TURTLE, base_iri=base))
-
-
-def canonical(graph):
-    copy = Dataset(graph)
-    copy.canonicalize(CanonicalizationAlgorithm.RDFC_1_0)
-    return copy
-
-
-def normalize(graph):
-    result = Dataset(graph)
-    for shortcut in ("subject", "predicate", "object", "graph", "datatype", "language"):
-        for triple in list(result.quads_for_predicate(rml(shortcut))):
-            term_map = BlankNode()
-            result.remove(triple)
-            result.add(Quad(triple.subject, rml(f"{shortcut}Map"), term_map))
-            result.add(Quad(term_map, rml("constant"), triple.object))
-
-    for triple in list(result.quads_for_predicate(rml("class"))):
-        parents = [
-            link.subject for link in result.quads_for_object(triple.subject)
-            if link.predicate == rml("subjectMap")
-        ]
-        if not parents:
-            continue
-        result.remove(triple)
-        for parent in parents:
-            pom, predicate_map, object_map = BlankNode(), BlankNode(), BlankNode()
-            for quad in (
-                Quad(parent, rml("predicateObjectMap"), pom),
-                Quad(pom, rml("predicateMap"), predicate_map),
-                Quad(pom, rml("objectMap"), object_map),
-                Quad(predicate_map, rml("constant"), RDF_TYPE),
-                Quad(object_map, rml("constant"), triple.object),
-            ):
-                result.add(quad)
-
-    # Remove redundant types only where the mapping structure implies them.
-    class_properties = {
-        rml("TriplesMap"): rml("subjectMap"),
-        rml("LogicalSource"): rml("source"),
-        rml("LogicalView"): rml("viewOn"),
-        rml("LogicalTarget"): rml("target"),
-        rml("RefObjectMap"): rml("parentTriplesMap"),
-    }
-    for triple in list(result.quads_for_predicate(RDF_TYPE)):
-        prop = class_properties.get(triple.object)
-        if prop and any(q.predicate == prop for q in result.quads_for_subject(triple.subject)):
-            result.remove(triple)
-        elif triple.object == rml("Source") and any(
-            q.predicate == rml("source") for q in result.quads_for_object(triple.subject)
-        ):
-            result.remove(triple)
-
-    # Compare explicit and implicit Core/FNML term types for ordinary term maps.
-    literal_expressions = {
-        rml(name) for name in ("reference", "languageMap", "datatypeMap", "functionExecution")
-    }
-    roles = defaultdict(set)
-    for role in ("subjectMap", "predicateMap", "objectMap", "graphMap"):
-        for triple in result.quads_for_predicate(rml(role)):
-            if isinstance(triple.object, (NamedNode, BlankNode)):
-                roles[triple.object].add(role)
-    for node, node_roles in roles.items():
-        quads = list(result.quads_for_subject(node))
-        properties = {quad.predicate for quad in quads}
-        term_types = [quad for quad in quads if quad.predicate == rml("termType")]
-        if rml("constant") in properties:
-            for quad in term_types:
-                result.remove(quad)
-        elif len(term_types) == 1 and not properties & {rml("parentTriplesMap"), rml("gather")}:
-            defaults = {
-                rml("Literal") if role == "objectMap" and properties & literal_expressions else rml("IRI")
-                for role in node_roles
-            }
-            if defaults == {term_types[0].object}:
-                result.remove(term_types[0])
-
-    return result
+    return Graph().parse(data=data, format="turtle", publicID=base)
 
 
 def read_fixture(case):
@@ -132,7 +50,7 @@ def read_fixture(case):
     warning = EXPECT_WARNING.search(notes)
     expected_warning = None if warning is None else warning[1] == "Yes"
     reference = turtle((case / "mapping.ttl").read_bytes(), base[1])
-    return base[1], expected_warning, canonical(reference), canonical(normalize(reference))
+    return base[1], expected_warning, reference, canonical(reference)
 
 
 def build(project, log, no_build):
@@ -182,9 +100,11 @@ def run_case(binary, case, fixture, artifacts, timeout):
     except (SyntaxError, ValueError) as error:
         return "invalid_turtle", code, warnings, warning_mismatch, str(error)
 
-    if canonical(actual) == reference:
+    if isomorphic(actual, reference):
         return "exact", code, warnings, warning_mismatch, ""
-    if canonical(normalize(actual)) == normalized_reference:
+    # The normalization of the YARRRML test cases (rml_compare.py): shortcuts expanded, inferable classes dropped,
+    # RML default term types made explicit (also for RML-CC gather maps and RML-FNML input value maps).
+    if isomorphic(canonical(actual), normalized_reference):
         return "normalized", code, warnings, warning_mismatch, ""
     detail = f"Generated RDF has {len(actual)} triples. Reference has {len(reference)}."
     return "mismatch", code, warnings, warning_mismatch, detail

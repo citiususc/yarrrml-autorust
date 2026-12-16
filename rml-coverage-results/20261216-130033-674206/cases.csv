@@ -1,31 +1,31 @@
 implementation,module,case,status,exit_code,warnings,warning_mismatch,detail,artifacts
-full,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-Alt
-full,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-Bag
-full,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-List
-full,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0001-Seq
-full,rml-cc,RMLTC-CC-0002-Bag,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0002-Bag
-full,rml-cc,RMLTC-CC-0002-List,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0002-List
-full,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0003-EB
-full,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0003-EL
+full,rml-cc,RMLTC-CC-0001-Alt,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0001-Alt
+full,rml-cc,RMLTC-CC-0001-Bag,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0001-Bag
+full,rml-cc,RMLTC-CC-0001-List,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0001-List
+full,rml-cc,RMLTC-CC-0001-Seq,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0001-Seq
+full,rml-cc,RMLTC-CC-0002-Bag,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0002-Bag
+full,rml-cc,RMLTC-CC-0002-List,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0002-List
+full,rml-cc,RMLTC-CC-0003-EB,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0003-EB
+full,rml-cc,RMLTC-CC-0003-EL,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0003-EL
 full,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0003-EL-BN
-full,rml-cc,RMLTC-CC-0003-EL-Named,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 22.,full/rml-cc/RMLTC-CC-0003-EL-Named
-full,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0003-NELb
-full,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full/rml-cc/RMLTC-CC-0004-SM1
-full,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full/rml-cc/RMLTC-CC-0004-SM2
-full,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full/rml-cc/RMLTC-CC-0004-SM4
-full,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full/rml-cc/RMLTC-CC-0004-SM5
-full,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,full/rml-cc/RMLTC-CC-0005-App1
-full,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-cc/RMLTC-CC-0005-Car1
-full,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0006-IT0
-full,rml-cc,RMLTC-CC-0006-IT1,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0006-IT1
-full,rml-cc,RMLTC-CC-0006-IT2,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-cc/RMLTC-CC-0006-IT2
-full,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full/rml-cc/RMLTC-CC-0006-IT3
-full,rml-cc,RMLTC-CC-0006-IT4,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full/rml-cc/RMLTC-CC-0006-IT4
-full,rml-cc,RMLTC-CC-0006-IT5,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-cc/RMLTC-CC-0006-IT5
-full,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,full/rml-cc/RMLTC-CC-0007-NES
+full,rml-cc,RMLTC-CC-0003-EL-Named,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0003-EL-Named
+full,rml-cc,RMLTC-CC-0003-NELb,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0003-NELb
+full,rml-cc,RMLTC-CC-0004-SM1,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0004-SM1
+full,rml-cc,RMLTC-CC-0004-SM2,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0004-SM2
+full,rml-cc,RMLTC-CC-0004-SM4,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0004-SM4
+full,rml-cc,RMLTC-CC-0004-SM5,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0004-SM5
+full,rml-cc,RMLTC-CC-0005-App1,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0005-App1
+full,rml-cc,RMLTC-CC-0005-Car1,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0005-Car1
+full,rml-cc,RMLTC-CC-0006-IT0,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0006-IT0
+full,rml-cc,RMLTC-CC-0006-IT1,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0006-IT1
+full,rml-cc,RMLTC-CC-0006-IT2,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0006-IT2
+full,rml-cc,RMLTC-CC-0006-IT3,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0006-IT3
+full,rml-cc,RMLTC-CC-0006-IT4,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0006-IT4
+full,rml-cc,RMLTC-CC-0006-IT5,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0006-IT5
+full,rml-cc,RMLTC-CC-0007-NES,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0007-NES
 full,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0008-ROMa
 full,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0008-ROMb
-full,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,full/rml-cc/RMLTC-CC-0010-Lista
+full,rml-cc,RMLTC-CC-0010-Lista,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0010-Lista
 full,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,full/rml-cc/RMLTC-CC-0010-Listb
 full,rml-core,RMLTC0000-JSON,normalized,0,0,False,,full/rml-core/RMLTC0000-JSON
 full,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0001b-JSON
@@ -85,26 +85,26 @@ full,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030e-JSO
 full,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,full/rml-core/RMLTC0030f-JSON
 full,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0031a-JSON
 full,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,full/rml-core/RMLTC0031b-JSON
-full,rml-core,RMLTC0031c-JSON,mismatch,0,0,False,Generated RDF has 18 triples. Reference has 18.,full/rml-core/RMLTC0031c-JSON
+full,rml-core,RMLTC0031c-JSON,normalized,0,0,False,,full/rml-core/RMLTC0031c-JSON
 full,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 10 triples. Reference has 9.,full/rml-core/RMLTC0032a
 full,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 10 triples. Reference has 9.,full/rml-core/RMLTC0032d
 full,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,full/rml-core/RMLTC0033a-JSON
 full,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0001-CSV
-full,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0002-CSV
-full,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,full/rml-fnml/RMLFNMLTC0003-CSV
-full,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0004-CSV
-full,rml-fnml,RMLFNMLTC0005-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0005-CSV
-full,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full/rml-fnml/RMLFNMLTC0007-CSV
-full,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full/rml-fnml/RMLFNMLTC0008-CSV
-full,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0011-CSV
-full,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full/rml-fnml/RMLFNMLTC0021-CSV
-full,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0031-CSV
-full,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full/rml-fnml/RMLFNMLTC0032-CSV
-full,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full/rml-fnml/RMLFNMLTC0041-CSV
-full,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,full/rml-fnml/RMLFNMLTC0051-CSV
-full,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,full/rml-fnml/RMLFNMLTC0061-CSV
-full,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full/rml-fnml/RMLFNMLTC0071-CSV
-full,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full/rml-fnml/RMLFNMLTC0081-CSV
+full,rml-fnml,RMLFNMLTC0002-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0002-CSV
+full,rml-fnml,RMLFNMLTC0003-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0003-CSV
+full,rml-fnml,RMLFNMLTC0004-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0004-CSV
+full,rml-fnml,RMLFNMLTC0005-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0005-CSV
+full,rml-fnml,RMLFNMLTC0007-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0007-CSV
+full,rml-fnml,RMLFNMLTC0008-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0008-CSV
+full,rml-fnml,RMLFNMLTC0011-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0011-CSV
+full,rml-fnml,RMLFNMLTC0021-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0021-CSV
+full,rml-fnml,RMLFNMLTC0031-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0031-CSV
+full,rml-fnml,RMLFNMLTC0032-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0032-CSV
+full,rml-fnml,RMLFNMLTC0041-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0041-CSV
+full,rml-fnml,RMLFNMLTC0051-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0051-CSV
+full,rml-fnml,RMLFNMLTC0061-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0061-CSV
+full,rml-fnml,RMLFNMLTC0071-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0071-CSV
+full,rml-fnml,RMLFNMLTC0081-CSV,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0081-CSV
 full,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,full/rml-fnml/RMLFNMLTC0200
 full,rml-io,RMLSTC0001a,normalized,0,0,False,,full/rml-io/RMLSTC0001a
 full,rml-io,RMLSTC0001b,normalized,0,0,False,,full/rml-io/RMLSTC0001b
@@ -149,28 +149,28 @@ full,rml-io,RMLTTC0002f,normalized,0,0,False,,full/rml-io/RMLTTC0002f
 full,rml-io,RMLTTC0002g,normalized,0,0,False,,full/rml-io/RMLTTC0002g
 full,rml-io,RMLTTC0002h,normalized,0,0,False,,full/rml-io/RMLTTC0002h
 full,rml-io,RMLTTC0002i,normalized,0,0,False,,full/rml-io/RMLTTC0002i
-full,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,full/rml-io/RMLTTC0002j
-full,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,full/rml-io/RMLTTC0002k
-full,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,full/rml-io/RMLTTC0002l
-full,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,full/rml-io/RMLTTC0002m
-full,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,full/rml-io/RMLTTC0002n
-full,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,full/rml-io/RMLTTC0002o
-full,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,full/rml-io/RMLTTC0002p
-full,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,full/rml-io/RMLTTC0002q
-full,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0002r
-full,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 48.,full/rml-io/RMLTTC0003a
-full,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004a
-full,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004b
-full,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004c
-full,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004e
-full,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004f
-full,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,full/rml-io/RMLTTC0004g
-full,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0005a
-full,rml-io,RMLTTC0005b,mismatch,0,1,True,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0005b
-full,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006b
-full,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006c
-full,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006d
-full,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,full/rml-io/RMLTTC0006e
+full,rml-io,RMLTTC0002j,normalized,0,0,False,,full/rml-io/RMLTTC0002j
+full,rml-io,RMLTTC0002k,normalized,0,0,False,,full/rml-io/RMLTTC0002k
+full,rml-io,RMLTTC0002l,normalized,0,0,False,,full/rml-io/RMLTTC0002l
+full,rml-io,RMLTTC0002m,normalized,0,0,False,,full/rml-io/RMLTTC0002m
+full,rml-io,RMLTTC0002n,normalized,0,0,False,,full/rml-io/RMLTTC0002n
+full,rml-io,RMLTTC0002o,normalized,0,0,False,,full/rml-io/RMLTTC0002o
+full,rml-io,RMLTTC0002p,normalized,0,0,False,,full/rml-io/RMLTTC0002p
+full,rml-io,RMLTTC0002q,normalized,0,0,False,,full/rml-io/RMLTTC0002q
+full,rml-io,RMLTTC0002r,normalized,0,0,False,,full/rml-io/RMLTTC0002r
+full,rml-io,RMLTTC0003a,normalized,0,0,False,,full/rml-io/RMLTTC0003a
+full,rml-io,RMLTTC0004a,normalized,0,0,False,,full/rml-io/RMLTTC0004a
+full,rml-io,RMLTTC0004b,normalized,0,0,False,,full/rml-io/RMLTTC0004b
+full,rml-io,RMLTTC0004c,normalized,0,0,False,,full/rml-io/RMLTTC0004c
+full,rml-io,RMLTTC0004e,normalized,0,0,False,,full/rml-io/RMLTTC0004e
+full,rml-io,RMLTTC0004f,normalized,0,0,False,,full/rml-io/RMLTTC0004f
+full,rml-io,RMLTTC0004g,normalized,0,0,False,,full/rml-io/RMLTTC0004g
+full,rml-io,RMLTTC0005a,normalized,0,0,False,,full/rml-io/RMLTTC0005a
+full,rml-io,RMLTTC0005b,normalized,0,1,True,,full/rml-io/RMLTTC0005b
+full,rml-io,RMLTTC0006b,normalized,0,0,False,,full/rml-io/RMLTTC0006b
+full,rml-io,RMLTTC0006c,normalized,0,0,False,,full/rml-io/RMLTTC0006c
+full,rml-io,RMLTTC0006d,normalized,0,0,False,,full/rml-io/RMLTTC0006d
+full,rml-io,RMLTTC0006e,normalized,0,0,False,,full/rml-io/RMLTTC0006e
 full,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0001a
 full,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0003a
 full,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,full/rml-io-registry/RMLIOREGTC0003d
@@ -259,33 +259,33 @@ full,rml-lv,RMLLVTC0010b,normalized,0,0,False,,full/rml-lv/RMLLVTC0010b
 full,rml-lv,RMLLVTC0010c,normalized,0,0,False,,full/rml-lv/RMLLVTC0010c
 full,rml-lv,RMLLVTC0010d,normalized,0,0,False,,full/rml-lv/RMLLVTC0010d
 full,rml-lv,RMLLVTC0010e,normalized,0,0,False,,full/rml-lv/RMLLVTC0010e
-full+compliance,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-Alt
-full+compliance,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-Bag
-full+compliance,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-List
-full+compliance,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0001-Seq
+full+compliance,rml-cc,RMLTC-CC-0001-Alt,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0001-Alt
+full+compliance,rml-cc,RMLTC-CC-0001-Bag,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0001-Bag
+full+compliance,rml-cc,RMLTC-CC-0001-List,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0001-List
+full+compliance,rml-cc,RMLTC-CC-0001-Seq,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0001-Seq
 full+compliance,rml-cc,RMLTC-CC-0002-Bag,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0002-Bag
 full+compliance,rml-cc,RMLTC-CC-0002-List,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0002-List
-full+compliance,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full+compliance/rml-cc/RMLTC-CC-0003-EB
-full+compliance,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,full+compliance/rml-cc/RMLTC-CC-0003-EL
+full+compliance,rml-cc,RMLTC-CC-0003-EB,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-EB
+full+compliance,rml-cc,RMLTC-CC-0003-EL,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-EL
 full+compliance,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-EL-BN
 full+compliance,rml-cc,RMLTC-CC-0003-EL-Named,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-EL-Named
-full+compliance,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0003-NELb
-full+compliance,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full+compliance/rml-cc/RMLTC-CC-0004-SM1
-full+compliance,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full+compliance/rml-cc/RMLTC-CC-0004-SM2
-full+compliance,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,full+compliance/rml-cc/RMLTC-CC-0004-SM4
-full+compliance,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,full+compliance/rml-cc/RMLTC-CC-0004-SM5
-full+compliance,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,full+compliance/rml-cc/RMLTC-CC-0005-App1
-full+compliance,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-cc/RMLTC-CC-0005-Car1
-full+compliance,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0006-IT0
+full+compliance,rml-cc,RMLTC-CC-0003-NELb,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0003-NELb
+full+compliance,rml-cc,RMLTC-CC-0004-SM1,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0004-SM1
+full+compliance,rml-cc,RMLTC-CC-0004-SM2,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0004-SM2
+full+compliance,rml-cc,RMLTC-CC-0004-SM4,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0004-SM4
+full+compliance,rml-cc,RMLTC-CC-0004-SM5,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0004-SM5
+full+compliance,rml-cc,RMLTC-CC-0005-App1,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0005-App1
+full+compliance,rml-cc,RMLTC-CC-0005-Car1,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0005-Car1
+full+compliance,rml-cc,RMLTC-CC-0006-IT0,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT0
 full+compliance,rml-cc,RMLTC-CC-0006-IT1,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT1
 full+compliance,rml-cc,RMLTC-CC-0006-IT2,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT2
-full+compliance,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,full+compliance/rml-cc/RMLTC-CC-0006-IT3
+full+compliance,rml-cc,RMLTC-CC-0006-IT3,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT3
 full+compliance,rml-cc,RMLTC-CC-0006-IT4,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT4
 full+compliance,rml-cc,RMLTC-CC-0006-IT5,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0006-IT5
-full+compliance,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,full+compliance/rml-cc/RMLTC-CC-0007-NES
+full+compliance,rml-cc,RMLTC-CC-0007-NES,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0007-NES
 full+compliance,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0008-ROMa
 full+compliance,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0008-ROMb
-full+compliance,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,full+compliance/rml-cc/RMLTC-CC-0010-Lista
+full+compliance,rml-cc,RMLTC-CC-0010-Lista,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0010-Lista
 full+compliance,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,full+compliance/rml-cc/RMLTC-CC-0010-Listb
 full+compliance,rml-core,RMLTC0000-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0000-JSON
 full+compliance,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0001b-JSON
@@ -350,21 +350,21 @@ full+compliance,rml-core,RMLTC0032a,normalized,0,0,False,,full+compliance/rml-co
 full+compliance,rml-core,RMLTC0032d,normalized,0,0,False,,full+compliance/rml-core/RMLTC0032d
 full+compliance,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0033a-JSON
 full+compliance,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0001-CSV
-full+compliance,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0002-CSV
-full+compliance,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,full+compliance/rml-fnml/RMLFNMLTC0003-CSV
-full+compliance,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0004-CSV
-full+compliance,rml-fnml,RMLFNMLTC0005-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0005-CSV
-full+compliance,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full+compliance/rml-fnml/RMLFNMLTC0007-CSV
-full+compliance,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full+compliance/rml-fnml/RMLFNMLTC0008-CSV
-full+compliance,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0011-CSV
-full+compliance,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,full+compliance/rml-fnml/RMLFNMLTC0021-CSV
-full+compliance,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0031-CSV
-full+compliance,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full+compliance/rml-fnml/RMLFNMLTC0032-CSV
-full+compliance,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,full+compliance/rml-fnml/RMLFNMLTC0041-CSV
-full+compliance,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,full+compliance/rml-fnml/RMLFNMLTC0051-CSV
-full+compliance,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,full+compliance/rml-fnml/RMLFNMLTC0061-CSV
-full+compliance,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full+compliance/rml-fnml/RMLFNMLTC0071-CSV
-full+compliance,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,full+compliance/rml-fnml/RMLFNMLTC0081-CSV
+full+compliance,rml-fnml,RMLFNMLTC0002-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0002-CSV
+full+compliance,rml-fnml,RMLFNMLTC0003-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0003-CSV
+full+compliance,rml-fnml,RMLFNMLTC0004-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0004-CSV
+full+compliance,rml-fnml,RMLFNMLTC0005-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0005-CSV
+full+compliance,rml-fnml,RMLFNMLTC0007-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0007-CSV
+full+compliance,rml-fnml,RMLFNMLTC0008-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0008-CSV
+full+compliance,rml-fnml,RMLFNMLTC0011-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0011-CSV
+full+compliance,rml-fnml,RMLFNMLTC0021-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0021-CSV
+full+compliance,rml-fnml,RMLFNMLTC0031-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0031-CSV
+full+compliance,rml-fnml,RMLFNMLTC0032-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0032-CSV
+full+compliance,rml-fnml,RMLFNMLTC0041-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0041-CSV
+full+compliance,rml-fnml,RMLFNMLTC0051-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0051-CSV
+full+compliance,rml-fnml,RMLFNMLTC0061-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0061-CSV
+full+compliance,rml-fnml,RMLFNMLTC0071-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0071-CSV
+full+compliance,rml-fnml,RMLFNMLTC0081-CSV,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0081-CSV
 full+compliance,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,full+compliance/rml-fnml/RMLFNMLTC0200
 full+compliance,rml-io,RMLSTC0001a,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0001a
 full+compliance,rml-io,RMLSTC0001b,normalized,0,0,False,,full+compliance/rml-io/RMLSTC0001b
@@ -409,28 +409,28 @@ full+compliance,rml-io,RMLTTC0002f,normalized,0,0,False,,full+compliance/rml-io/
 full+compliance,rml-io,RMLTTC0002g,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002g
 full+compliance,rml-io,RMLTTC0002h,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002h
 full+compliance,rml-io,RMLTTC0002i,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002i
-full+compliance,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 40.,full+compliance/rml-io/RMLTTC0002j
-full+compliance,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 38 triples. Reference has 42.,full+compliance/rml-io/RMLTTC0002k
-full+compliance,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 40.,full+compliance/rml-io/RMLTTC0002l
-full+compliance,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 38.,full+compliance/rml-io/RMLTTC0002m
-full+compliance,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 38.,full+compliance/rml-io/RMLTTC0002n
-full+compliance,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 38 triples. Reference has 42.,full+compliance/rml-io/RMLTTC0002o
-full+compliance,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 43 triples. Reference has 48.,full+compliance/rml-io/RMLTTC0002p
-full+compliance,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 43 triples. Reference has 48.,full+compliance/rml-io/RMLTTC0002q
-full+compliance,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0002r
-full+compliance,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 44 triples. Reference has 48.,full+compliance/rml-io/RMLTTC0003a
-full+compliance,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004a
-full+compliance,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004b
-full+compliance,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004c
-full+compliance,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004e
-full+compliance,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004f
-full+compliance,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 30.,full+compliance/rml-io/RMLTTC0004g
-full+compliance,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0005a
-full+compliance,rml-io,RMLTTC0005b,mismatch,0,1,True,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0005b
-full+compliance,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006b
-full+compliance,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006c
-full+compliance,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006d
-full+compliance,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 31.,full+compliance/rml-io/RMLTTC0006e
+full+compliance,rml-io,RMLTTC0002j,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002j
+full+compliance,rml-io,RMLTTC0002k,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002k
+full+compliance,rml-io,RMLTTC0002l,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002l
+full+compliance,rml-io,RMLTTC0002m,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002m
+full+compliance,rml-io,RMLTTC0002n,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002n
+full+compliance,rml-io,RMLTTC0002o,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002o
+full+compliance,rml-io,RMLTTC0002p,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002p
+full+compliance,rml-io,RMLTTC0002q,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002q
+full+compliance,rml-io,RMLTTC0002r,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0002r
+full+compliance,rml-io,RMLTTC0003a,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0003a
+full+compliance,rml-io,RMLTTC0004a,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0004a
+full+compliance,rml-io,RMLTTC0004b,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0004b
+full+compliance,rml-io,RMLTTC0004c,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0004c
+full+compliance,rml-io,RMLTTC0004e,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0004e
+full+compliance,rml-io,RMLTTC0004f,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0004f
+full+compliance,rml-io,RMLTTC0004g,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0004g
+full+compliance,rml-io,RMLTTC0005a,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0005a
+full+compliance,rml-io,RMLTTC0005b,normalized,0,1,True,,full+compliance/rml-io/RMLTTC0005b
+full+compliance,rml-io,RMLTTC0006b,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0006b
+full+compliance,rml-io,RMLTTC0006c,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0006c
+full+compliance,rml-io,RMLTTC0006d,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0006d
+full+compliance,rml-io,RMLTTC0006e,normalized,0,0,False,,full+compliance/rml-io/RMLTTC0006e
 full+compliance,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0001a
 full+compliance,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0003a
 full+compliance,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,full+compliance/rml-io-registry/RMLIOREGTC0003d
@@ -519,33 +519,33 @@ full+compliance,rml-lv,RMLLVTC0010b,normalized,0,0,False,,full+compliance/rml-lv
 full+compliance,rml-lv,RMLLVTC0010c,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010c
 full+compliance,rml-lv,RMLLVTC0010d,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010d
 full+compliance,rml-lv,RMLLVTC0010e,normalized,0,0,False,,full+compliance/rml-lv/RMLLVTC0010e
-no-algorithm,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-Alt
-no-algorithm,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-Bag
-no-algorithm,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-List
-no-algorithm,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0001-Seq
-no-algorithm,rml-cc,RMLTC-CC-0002-Bag,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0002-Bag
-no-algorithm,rml-cc,RMLTC-CC-0002-List,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0002-List
-no-algorithm,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0003-EB
-no-algorithm,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0003-EL
+no-algorithm,rml-cc,RMLTC-CC-0001-Alt,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0001-Alt
+no-algorithm,rml-cc,RMLTC-CC-0001-Bag,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0001-Bag
+no-algorithm,rml-cc,RMLTC-CC-0001-List,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0001-List
+no-algorithm,rml-cc,RMLTC-CC-0001-Seq,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0001-Seq
+no-algorithm,rml-cc,RMLTC-CC-0002-Bag,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0002-Bag
+no-algorithm,rml-cc,RMLTC-CC-0002-List,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0002-List
+no-algorithm,rml-cc,RMLTC-CC-0003-EB,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0003-EB
+no-algorithm,rml-cc,RMLTC-CC-0003-EL,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0003-EL
 no-algorithm,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0003-EL-BN
-no-algorithm,rml-cc,RMLTC-CC-0003-EL-Named,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 22.,no-algorithm/rml-cc/RMLTC-CC-0003-EL-Named
-no-algorithm,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0003-NELb
-no-algorithm,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-algorithm/rml-cc/RMLTC-CC-0004-SM1
-no-algorithm,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-algorithm/rml-cc/RMLTC-CC-0004-SM2
-no-algorithm,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-algorithm/rml-cc/RMLTC-CC-0004-SM4
-no-algorithm,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-algorithm/rml-cc/RMLTC-CC-0004-SM5
-no-algorithm,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,no-algorithm/rml-cc/RMLTC-CC-0005-App1
-no-algorithm,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-cc/RMLTC-CC-0005-Car1
-no-algorithm,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0006-IT0
-no-algorithm,rml-cc,RMLTC-CC-0006-IT1,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0006-IT1
-no-algorithm,rml-cc,RMLTC-CC-0006-IT2,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-cc/RMLTC-CC-0006-IT2
-no-algorithm,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-algorithm/rml-cc/RMLTC-CC-0006-IT3
-no-algorithm,rml-cc,RMLTC-CC-0006-IT4,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-algorithm/rml-cc/RMLTC-CC-0006-IT4
-no-algorithm,rml-cc,RMLTC-CC-0006-IT5,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-cc/RMLTC-CC-0006-IT5
-no-algorithm,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,no-algorithm/rml-cc/RMLTC-CC-0007-NES
+no-algorithm,rml-cc,RMLTC-CC-0003-EL-Named,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0003-EL-Named
+no-algorithm,rml-cc,RMLTC-CC-0003-NELb,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0003-NELb
+no-algorithm,rml-cc,RMLTC-CC-0004-SM1,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0004-SM1
+no-algorithm,rml-cc,RMLTC-CC-0004-SM2,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0004-SM2
+no-algorithm,rml-cc,RMLTC-CC-0004-SM4,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0004-SM4
+no-algorithm,rml-cc,RMLTC-CC-0004-SM5,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0004-SM5
+no-algorithm,rml-cc,RMLTC-CC-0005-App1,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0005-App1
+no-algorithm,rml-cc,RMLTC-CC-0005-Car1,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0005-Car1
+no-algorithm,rml-cc,RMLTC-CC-0006-IT0,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0006-IT0
+no-algorithm,rml-cc,RMLTC-CC-0006-IT1,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0006-IT1
+no-algorithm,rml-cc,RMLTC-CC-0006-IT2,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0006-IT2
+no-algorithm,rml-cc,RMLTC-CC-0006-IT3,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0006-IT3
+no-algorithm,rml-cc,RMLTC-CC-0006-IT4,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0006-IT4
+no-algorithm,rml-cc,RMLTC-CC-0006-IT5,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0006-IT5
+no-algorithm,rml-cc,RMLTC-CC-0007-NES,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0007-NES
 no-algorithm,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0008-ROMa
 no-algorithm,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0008-ROMb
-no-algorithm,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,no-algorithm/rml-cc/RMLTC-CC-0010-Lista
+no-algorithm,rml-cc,RMLTC-CC-0010-Lista,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0010-Lista
 no-algorithm,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,no-algorithm/rml-cc/RMLTC-CC-0010-Listb
 no-algorithm,rml-core,RMLTC0000-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0000-JSON
 no-algorithm,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0001b-JSON
@@ -605,26 +605,26 @@ no-algorithm,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,no-algorithm/rml-cor
 no-algorithm,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0030f-JSON
 no-algorithm,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031a-JSON
 no-algorithm,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031b-JSON
-no-algorithm,rml-core,RMLTC0031c-JSON,mismatch,0,0,False,Generated RDF has 18 triples. Reference has 18.,no-algorithm/rml-core/RMLTC0031c-JSON
+no-algorithm,rml-core,RMLTC0031c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031c-JSON
 no-algorithm,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-algorithm/rml-core/RMLTC0032a
 no-algorithm,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-algorithm/rml-core/RMLTC0032d
 no-algorithm,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0033a-JSON
 no-algorithm,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0001-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0002-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,no-algorithm/rml-fnml/RMLFNMLTC0003-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0004-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0005-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0005-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-algorithm/rml-fnml/RMLFNMLTC0007-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-algorithm/rml-fnml/RMLFNMLTC0008-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0011-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-algorithm/rml-fnml/RMLFNMLTC0021-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0031-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-algorithm/rml-fnml/RMLFNMLTC0032-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-algorithm/rml-fnml/RMLFNMLTC0041-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,no-algorithm/rml-fnml/RMLFNMLTC0051-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,no-algorithm/rml-fnml/RMLFNMLTC0061-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-algorithm/rml-fnml/RMLFNMLTC0071-CSV
-no-algorithm,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-algorithm/rml-fnml/RMLFNMLTC0081-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0002-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0002-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0003-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0003-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0004-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0004-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0005-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0005-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0007-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0007-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0008-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0008-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0011-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0011-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0021-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0021-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0031-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0031-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0032-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0032-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0041-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0041-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0051-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0051-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0061-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0061-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0071-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0071-CSV
+no-algorithm,rml-fnml,RMLFNMLTC0081-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0081-CSV
 no-algorithm,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0200
 no-algorithm,rml-io,RMLSTC0001a,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0001a
 no-algorithm,rml-io,RMLSTC0001b,normalized,0,0,False,,no-algorithm/rml-io/RMLSTC0001b
@@ -669,28 +669,28 @@ no-algorithm,rml-io,RMLTTC0002f,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC
 no-algorithm,rml-io,RMLTTC0002g,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002g
 no-algorithm,rml-io,RMLTTC0002h,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002h
 no-algorithm,rml-io,RMLTTC0002i,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002i
-no-algorithm,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-algorithm/rml-io/RMLTTC0002j
-no-algorithm,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-algorithm/rml-io/RMLTTC0002k
-no-algorithm,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-algorithm/rml-io/RMLTTC0002l
-no-algorithm,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-algorithm/rml-io/RMLTTC0002m
-no-algorithm,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-algorithm/rml-io/RMLTTC0002n
-no-algorithm,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-algorithm/rml-io/RMLTTC0002o
-no-algorithm,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-algorithm/rml-io/RMLTTC0002p
-no-algorithm,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-algorithm/rml-io/RMLTTC0002q
-no-algorithm,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0002r
-no-algorithm,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 48.,no-algorithm/rml-io/RMLTTC0003a
-no-algorithm,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004a
-no-algorithm,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004b
-no-algorithm,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004c
-no-algorithm,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004e
-no-algorithm,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004f
-no-algorithm,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-algorithm/rml-io/RMLTTC0004g
-no-algorithm,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0005a
-no-algorithm,rml-io,RMLTTC0005b,mismatch,0,1,True,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0005b
-no-algorithm,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006b
-no-algorithm,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006c
-no-algorithm,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006d
-no-algorithm,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-algorithm/rml-io/RMLTTC0006e
+no-algorithm,rml-io,RMLTTC0002j,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002j
+no-algorithm,rml-io,RMLTTC0002k,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002k
+no-algorithm,rml-io,RMLTTC0002l,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002l
+no-algorithm,rml-io,RMLTTC0002m,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002m
+no-algorithm,rml-io,RMLTTC0002n,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002n
+no-algorithm,rml-io,RMLTTC0002o,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002o
+no-algorithm,rml-io,RMLTTC0002p,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002p
+no-algorithm,rml-io,RMLTTC0002q,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002q
+no-algorithm,rml-io,RMLTTC0002r,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0002r
+no-algorithm,rml-io,RMLTTC0003a,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0003a
+no-algorithm,rml-io,RMLTTC0004a,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0004a
+no-algorithm,rml-io,RMLTTC0004b,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0004b
+no-algorithm,rml-io,RMLTTC0004c,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0004c
+no-algorithm,rml-io,RMLTTC0004e,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0004e
+no-algorithm,rml-io,RMLTTC0004f,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0004f
+no-algorithm,rml-io,RMLTTC0004g,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0004g
+no-algorithm,rml-io,RMLTTC0005a,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0005a
+no-algorithm,rml-io,RMLTTC0005b,normalized,0,1,True,,no-algorithm/rml-io/RMLTTC0005b
+no-algorithm,rml-io,RMLTTC0006b,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0006b
+no-algorithm,rml-io,RMLTTC0006c,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0006c
+no-algorithm,rml-io,RMLTTC0006d,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0006d
+no-algorithm,rml-io,RMLTTC0006e,normalized,0,0,False,,no-algorithm/rml-io/RMLTTC0006e
 no-algorithm,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0001a
 no-algorithm,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0003a
 no-algorithm,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,no-algorithm/rml-io-registry/RMLIOREGTC0003d
@@ -779,33 +779,33 @@ no-algorithm,rml-lv,RMLLVTC0010b,normalized,0,0,False,,no-algorithm/rml-lv/RMLLV
 no-algorithm,rml-lv,RMLLVTC0010c,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010c
 no-algorithm,rml-lv,RMLLVTC0010d,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010d
 no-algorithm,rml-lv,RMLLVTC0010e,normalized,0,0,False,,no-algorithm/rml-lv/RMLLVTC0010e
-no-grammar,rml-cc,RMLTC-CC-0001-Alt,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-Alt
-no-grammar,rml-cc,RMLTC-CC-0001-Bag,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-Bag
-no-grammar,rml-cc,RMLTC-CC-0001-List,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-List
-no-grammar,rml-cc,RMLTC-CC-0001-Seq,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0001-Seq
-no-grammar,rml-cc,RMLTC-CC-0002-Bag,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0002-Bag
-no-grammar,rml-cc,RMLTC-CC-0002-List,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0002-List
-no-grammar,rml-cc,RMLTC-CC-0003-EB,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0003-EB
-no-grammar,rml-cc,RMLTC-CC-0003-EL,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0003-EL
+no-grammar,rml-cc,RMLTC-CC-0001-Alt,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0001-Alt
+no-grammar,rml-cc,RMLTC-CC-0001-Bag,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0001-Bag
+no-grammar,rml-cc,RMLTC-CC-0001-List,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0001-List
+no-grammar,rml-cc,RMLTC-CC-0001-Seq,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0001-Seq
+no-grammar,rml-cc,RMLTC-CC-0002-Bag,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0002-Bag
+no-grammar,rml-cc,RMLTC-CC-0002-List,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0002-List
+no-grammar,rml-cc,RMLTC-CC-0003-EB,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0003-EB
+no-grammar,rml-cc,RMLTC-CC-0003-EL,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0003-EL
 no-grammar,rml-cc,RMLTC-CC-0003-EL-BN,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0003-EL-BN
-no-grammar,rml-cc,RMLTC-CC-0003-EL-Named,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 22.,no-grammar/rml-cc/RMLTC-CC-0003-EL-Named
-no-grammar,rml-cc,RMLTC-CC-0003-NELb,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0003-NELb
-no-grammar,rml-cc,RMLTC-CC-0004-SM1,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-grammar/rml-cc/RMLTC-CC-0004-SM1
-no-grammar,rml-cc,RMLTC-CC-0004-SM2,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-grammar/rml-cc/RMLTC-CC-0004-SM2
-no-grammar,rml-cc,RMLTC-CC-0004-SM4,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 19.,no-grammar/rml-cc/RMLTC-CC-0004-SM4
-no-grammar,rml-cc,RMLTC-CC-0004-SM5,mismatch,0,0,False,Generated RDF has 14 triples. Reference has 14.,no-grammar/rml-cc/RMLTC-CC-0004-SM5
-no-grammar,rml-cc,RMLTC-CC-0005-App1,mismatch,0,0,False,Generated RDF has 22 triples. Reference has 23.,no-grammar/rml-cc/RMLTC-CC-0005-App1
-no-grammar,rml-cc,RMLTC-CC-0005-Car1,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-cc/RMLTC-CC-0005-Car1
-no-grammar,rml-cc,RMLTC-CC-0006-IT0,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0006-IT0
-no-grammar,rml-cc,RMLTC-CC-0006-IT1,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0006-IT1
-no-grammar,rml-cc,RMLTC-CC-0006-IT2,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-cc/RMLTC-CC-0006-IT2
-no-grammar,rml-cc,RMLTC-CC-0006-IT3,mismatch,0,0,False,Generated RDF has 19 triples. Reference has 20.,no-grammar/rml-cc/RMLTC-CC-0006-IT3
-no-grammar,rml-cc,RMLTC-CC-0006-IT4,mismatch,0,0,False,Generated RDF has 20 triples. Reference has 21.,no-grammar/rml-cc/RMLTC-CC-0006-IT4
-no-grammar,rml-cc,RMLTC-CC-0006-IT5,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-cc/RMLTC-CC-0006-IT5
-no-grammar,rml-cc,RMLTC-CC-0007-NES,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 31.,no-grammar/rml-cc/RMLTC-CC-0007-NES
+no-grammar,rml-cc,RMLTC-CC-0003-EL-Named,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0003-EL-Named
+no-grammar,rml-cc,RMLTC-CC-0003-NELb,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0003-NELb
+no-grammar,rml-cc,RMLTC-CC-0004-SM1,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0004-SM1
+no-grammar,rml-cc,RMLTC-CC-0004-SM2,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0004-SM2
+no-grammar,rml-cc,RMLTC-CC-0004-SM4,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0004-SM4
+no-grammar,rml-cc,RMLTC-CC-0004-SM5,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0004-SM5
+no-grammar,rml-cc,RMLTC-CC-0005-App1,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0005-App1
+no-grammar,rml-cc,RMLTC-CC-0005-Car1,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0005-Car1
+no-grammar,rml-cc,RMLTC-CC-0006-IT0,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0006-IT0
+no-grammar,rml-cc,RMLTC-CC-0006-IT1,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0006-IT1
+no-grammar,rml-cc,RMLTC-CC-0006-IT2,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0006-IT2
+no-grammar,rml-cc,RMLTC-CC-0006-IT3,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0006-IT3
+no-grammar,rml-cc,RMLTC-CC-0006-IT4,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0006-IT4
+no-grammar,rml-cc,RMLTC-CC-0006-IT5,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0006-IT5
+no-grammar,rml-cc,RMLTC-CC-0007-NES,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0007-NES
 no-grammar,rml-cc,RMLTC-CC-0008-ROMa,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0008-ROMa
 no-grammar,rml-cc,RMLTC-CC-0008-ROMb,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0008-ROMb
-no-grammar,rml-cc,RMLTC-CC-0010-Lista,mismatch,0,0,False,Generated RDF has 21 triples. Reference has 23.,no-grammar/rml-cc/RMLTC-CC-0010-Lista
+no-grammar,rml-cc,RMLTC-CC-0010-Lista,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0010-Lista
 no-grammar,rml-cc,RMLTC-CC-0010-Listb,normalized,0,0,False,,no-grammar/rml-cc/RMLTC-CC-0010-Listb
 no-grammar,rml-core,RMLTC0000-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0000-JSON
 no-grammar,rml-core,RMLTC0001b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0001b-JSON
@@ -865,26 +865,26 @@ no-grammar,rml-core,RMLTC0030e-JSON,normalized,0,0,False,,no-grammar/rml-core/RM
 no-grammar,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0030f-JSON
 no-grammar,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031a-JSON
 no-grammar,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031b-JSON
-no-grammar,rml-core,RMLTC0031c-JSON,mismatch,0,0,False,Generated RDF has 18 triples. Reference has 18.,no-grammar/rml-core/RMLTC0031c-JSON
+no-grammar,rml-core,RMLTC0031c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031c-JSON
 no-grammar,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-grammar/rml-core/RMLTC0032a
 no-grammar,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-grammar/rml-core/RMLTC0032d
 no-grammar,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0033a-JSON
 no-grammar,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0001-CSV
-no-grammar,rml-fnml,RMLFNMLTC0002-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0002-CSV
-no-grammar,rml-fnml,RMLFNMLTC0003-CSV,mismatch,0,0,False,Generated RDF has 24 triples. Reference has 25.,no-grammar/rml-fnml/RMLFNMLTC0003-CSV
-no-grammar,rml-fnml,RMLFNMLTC0004-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0004-CSV
+no-grammar,rml-fnml,RMLFNMLTC0002-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0002-CSV
+no-grammar,rml-fnml,RMLFNMLTC0003-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0003-CSV
+no-grammar,rml-fnml,RMLFNMLTC0004-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0004-CSV
 no-grammar,rml-fnml,RMLFNMLTC0005-CSV,translation_error,1,0,,See stderr.log,no-grammar/rml-fnml/RMLFNMLTC0005-CSV
-no-grammar,rml-fnml,RMLFNMLTC0007-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-grammar/rml-fnml/RMLFNMLTC0007-CSV
-no-grammar,rml-fnml,RMLFNMLTC0008-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-grammar/rml-fnml/RMLFNMLTC0008-CSV
-no-grammar,rml-fnml,RMLFNMLTC0011-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0011-CSV
-no-grammar,rml-fnml,RMLFNMLTC0021-CSV,mismatch,0,0,False,Generated RDF has 28 triples. Reference has 29.,no-grammar/rml-fnml/RMLFNMLTC0021-CSV
-no-grammar,rml-fnml,RMLFNMLTC0031-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0031-CSV
-no-grammar,rml-fnml,RMLFNMLTC0032-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-grammar/rml-fnml/RMLFNMLTC0032-CSV
-no-grammar,rml-fnml,RMLFNMLTC0041-CSV,mismatch,0,0,False,Generated RDF has 23 triples. Reference has 24.,no-grammar/rml-fnml/RMLFNMLTC0041-CSV
-no-grammar,rml-fnml,RMLFNMLTC0051-CSV,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 43.,no-grammar/rml-fnml/RMLFNMLTC0051-CSV
-no-grammar,rml-fnml,RMLFNMLTC0061-CSV,mismatch,0,0,False,Generated RDF has 25 triples. Reference has 27.,no-grammar/rml-fnml/RMLFNMLTC0061-CSV
-no-grammar,rml-fnml,RMLFNMLTC0071-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-grammar/rml-fnml/RMLFNMLTC0071-CSV
-no-grammar,rml-fnml,RMLFNMLTC0081-CSV,mismatch,0,0,False,Generated RDF has 30 triples. Reference has 32.,no-grammar/rml-fnml/RMLFNMLTC0081-CSV
+no-grammar,rml-fnml,RMLFNMLTC0007-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0007-CSV
+no-grammar,rml-fnml,RMLFNMLTC0008-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0008-CSV
+no-grammar,rml-fnml,RMLFNMLTC0011-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0011-CSV
+no-grammar,rml-fnml,RMLFNMLTC0021-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0021-CSV
+no-grammar,rml-fnml,RMLFNMLTC0031-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0031-CSV
+no-grammar,rml-fnml,RMLFNMLTC0032-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0032-CSV
+no-grammar,rml-fnml,RMLFNMLTC0041-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0041-CSV
+no-grammar,rml-fnml,RMLFNMLTC0051-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0051-CSV
+no-grammar,rml-fnml,RMLFNMLTC0061-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0061-CSV
+no-grammar,rml-fnml,RMLFNMLTC0071-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0071-CSV
+no-grammar,rml-fnml,RMLFNMLTC0081-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0081-CSV
 no-grammar,rml-fnml,RMLFNMLTC0200,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0200
 no-grammar,rml-io,RMLSTC0001a,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0001a
 no-grammar,rml-io,RMLSTC0001b,normalized,0,0,False,,no-grammar/rml-io/RMLSTC0001b
@@ -929,28 +929,28 @@ no-grammar,rml-io,RMLTTC0002f,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002
 no-grammar,rml-io,RMLTTC0002g,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002g
 no-grammar,rml-io,RMLTTC0002h,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002h
 no-grammar,rml-io,RMLTTC0002i,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002i
-no-grammar,rml-io,RMLTTC0002j,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-grammar/rml-io/RMLTTC0002j
-no-grammar,rml-io,RMLTTC0002k,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-grammar/rml-io/RMLTTC0002k
-no-grammar,rml-io,RMLTTC0002l,mismatch,0,0,False,Generated RDF has 34 triples. Reference has 40.,no-grammar/rml-io/RMLTTC0002l
-no-grammar,rml-io,RMLTTC0002m,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-grammar/rml-io/RMLTTC0002m
-no-grammar,rml-io,RMLTTC0002n,mismatch,0,0,False,Generated RDF has 32 triples. Reference has 38.,no-grammar/rml-io/RMLTTC0002n
-no-grammar,rml-io,RMLTTC0002o,mismatch,0,0,False,Generated RDF has 36 triples. Reference has 42.,no-grammar/rml-io/RMLTTC0002o
-no-grammar,rml-io,RMLTTC0002p,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-grammar/rml-io/RMLTTC0002p
-no-grammar,rml-io,RMLTTC0002q,mismatch,0,0,False,Generated RDF has 41 triples. Reference has 48.,no-grammar/rml-io/RMLTTC0002q
-no-grammar,rml-io,RMLTTC0002r,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0002r
-no-grammar,rml-io,RMLTTC0003a,mismatch,0,0,False,Generated RDF has 42 triples. Reference has 48.,no-grammar/rml-io/RMLTTC0003a
-no-grammar,rml-io,RMLTTC0004a,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004a
-no-grammar,rml-io,RMLTTC0004b,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004b
-no-grammar,rml-io,RMLTTC0004c,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004c
-no-grammar,rml-io,RMLTTC0004e,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004e
-no-grammar,rml-io,RMLTTC0004f,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004f
-no-grammar,rml-io,RMLTTC0004g,mismatch,0,0,False,Generated RDF has 26 triples. Reference has 30.,no-grammar/rml-io/RMLTTC0004g
-no-grammar,rml-io,RMLTTC0005a,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0005a
-no-grammar,rml-io,RMLTTC0005b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0005b
-no-grammar,rml-io,RMLTTC0006b,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006b
-no-grammar,rml-io,RMLTTC0006c,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006c
-no-grammar,rml-io,RMLTTC0006d,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006d
-no-grammar,rml-io,RMLTTC0006e,mismatch,0,0,False,Generated RDF has 27 triples. Reference has 31.,no-grammar/rml-io/RMLTTC0006e
+no-grammar,rml-io,RMLTTC0002j,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002j
+no-grammar,rml-io,RMLTTC0002k,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002k
+no-grammar,rml-io,RMLTTC0002l,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002l
+no-grammar,rml-io,RMLTTC0002m,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002m
+no-grammar,rml-io,RMLTTC0002n,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002n
+no-grammar,rml-io,RMLTTC0002o,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002o
+no-grammar,rml-io,RMLTTC0002p,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002p
+no-grammar,rml-io,RMLTTC0002q,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002q
+no-grammar,rml-io,RMLTTC0002r,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0002r
+no-grammar,rml-io,RMLTTC0003a,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0003a
+no-grammar,rml-io,RMLTTC0004a,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0004a
+no-grammar,rml-io,RMLTTC0004b,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0004b
+no-grammar,rml-io,RMLTTC0004c,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0004c
+no-grammar,rml-io,RMLTTC0004e,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0004e
+no-grammar,rml-io,RMLTTC0004f,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0004f
+no-grammar,rml-io,RMLTTC0004g,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0004g
+no-grammar,rml-io,RMLTTC0005a,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0005a
+no-grammar,rml-io,RMLTTC0005b,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0005b
+no-grammar,rml-io,RMLTTC0006b,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0006b
+no-grammar,rml-io,RMLTTC0006c,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0006c
+no-grammar,rml-io,RMLTTC0006d,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0006d
+no-grammar,rml-io,RMLTTC0006e,normalized,0,0,False,,no-grammar/rml-io/RMLTTC0006e
 no-grammar,rml-io-registry,RMLIOREGTC0001a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0001a
 no-grammar,rml-io-registry,RMLIOREGTC0003a,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0003a
 no-grammar,rml-io-registry,RMLIOREGTC0003d,normalized,0,0,False,,no-grammar/rml-io-registry/RMLIOREGTC0003d
