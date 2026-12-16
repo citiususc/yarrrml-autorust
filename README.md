@@ -10,7 +10,7 @@ Install a stable Rust toolchain with Cargo and [uv](https://docs.astral.sh/uv/).
 uv run --script run_rml_coverage.py
 ```
 
-The runner builds all four binaries in release mode using their Cargo lockfiles. The script metadata pins rdflib for Turtle parsing and graph comparison. Generated and expected mappings are compared after the normalization of the YARRRML test cases, in [rml_compare.py](rml_compare.py) (a copy of `tools/rml_compare.py` of the test cases). The initial dependency download may require network access.
+The runner builds all four binaries in release mode using their Cargo lockfiles. The script metadata pins rdflib for Turtle parsing and graph comparison. Generated and expected mappings are compared after the normalization of the YARRRML test cases, in [rml_compare.py](rml_compare.py) (a copy of [`test-cases/tools/rml_compare.py`](https://github.com/kg-construct/yarrrml/tree/main/test-cases/tools/rml_compare.py) of the YARRRML test cases). The initial dependency download may require network access.
 
 ```sh
 uv run --script run_rml_coverage.py --implementation full+compliance --module rml-fnml
@@ -25,7 +25,7 @@ Repeat either filter to select multiple values. Use `--no-build` to reuse existi
 | [full/](full/), [full+compliance/](full+compliance/), [no-algorithm/](no-algorithm/), [no-grammar/](no-grammar/) | Translator sources, lockfiles, original experiment inputs and per-translator tests |
 | [rml-coverage/](rml-coverage/) | YARRRML fixtures, expected RML mappings, test data and upstream provenance |
 | [run_rml_coverage.py](run_rml_coverage.py) | Build, translate, compare and collect results |
-| [rml_compare.py](rml_compare.py) | Normalization and comparison of RML rules, copied from the YARRRML test cases |
+| [rml_compare.py](rml_compare.py) | Normalization and comparison of RML rules, copied from the YARRRML test cases in [kg-construct/yarrrml](https://github.com/kg-construct/yarrrml) |
 | [REPORT.md](REPORT.md) and [failure-details.csv](failure-details.csv) | English analysis and per-case evidence |
 | [Baseline results](rml-coverage-results/20261216-130033-674206/) | Checked-in CSVs, build logs, generated Turtle and stderr |
 

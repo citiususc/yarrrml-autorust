@@ -1,5 +1,6 @@
-# Copied from the YARRRML test cases (yarrrml-test-cases, tools/rml_compare.py, commit 9faaa74), so that this
-# experiment scores translators with the same normalization as the test suite. Keep the two copies in step.
+# Copied from the YARRRML test cases (https://github.com/kg-construct/yarrrml, test-cases/tools/rml_compare.py,
+# commit 9d49fcd), so that this experiment scores translators with the same normalization as the test suite.
+# Keep the two copies in step.
 """Normalization and comparison of RML rules and RDF output for the YARRRML test cases.
 
 The rules are compared after `canonical()`:
