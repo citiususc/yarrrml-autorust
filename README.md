@@ -1,6 +1,6 @@
 # YARRRML translator coverage
 
-This repository compares four independent Rust YARRRML-to-RML translators against the same 260 RML coverage fixtures. The [English failure report](REPORT.md) explains the 23 failed implementation–case pairs in the checked-in run. [Failure details](failure-details.csv) links each failed pair to its input, reference mapping, generated mapping and diagnostics.
+This repository compares four independent Rust YARRRML-to-RML translators against the same 260 RML coverage fixtures. The [English failure report](REPORT.md) explains the 18 failed implementation–case pairs in the checked-in run. [Failure details](failure-details.csv) links each failed pair to its input, reference mapping, generated mapping and diagnostics.
 
 ## Run the suite
 
