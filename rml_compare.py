@@ -1,5 +1,5 @@
 # Copied from the YARRRML test cases (https://github.com/kg-construct/yarrrml, test-cases/tools/rml_compare.py,
-# commit 9d49fcd), so that this experiment scores translators with the same normalization as the test suite.
+# commit d31acfd), so that this experiment scores translators with the same normalization as the test suite.
 # Keep the two copies in step.
 """Normalization and comparison of RML rules and RDF output for the YARRRML test cases.
 
@@ -109,13 +109,15 @@ def expand_shortcuts(g: Graph) -> Graph:
 
 def canonical(g: Graph, keep_stated_defaults: bool = False) -> Graph:
     """The rules in canonical form; with keep_stated_defaults, the stated rml:encoding and rml:strategy stay,
-    as YARRRML states them too (encoding: utf-8, strategy: append), and so do the STRUCTURAL_TYPES."""
+    as YARRRML states them too (encoding: utf-8, strategy: append), and so do the STRUCTURAL_TYPES and a constant
+    language map next to a plain constant."""
     g = expand_shortcuts(g)
     dropped = INFERABLE_TYPES if keep_stated_defaults else INFERABLE_TYPES | STRUCTURAL_TYPES
     for s, o in list(g.subject_objects(RDF_TYPE)):
         if o in dropped:
             g.remove((s, RDF_TYPE, o))
-    _fold_constant_language(g)
+    if not keep_stated_defaults:
+        _fold_constant_language(g)
     if not keep_stated_defaults:
         g.remove((None, RML.encoding, RML["UTF-8"]))  # the default encoding of RML-IO
         g.remove((None, RML.strategy, RML.append))  # the default strategy of RML-CC
