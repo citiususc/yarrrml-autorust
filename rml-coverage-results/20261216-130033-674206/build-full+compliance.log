@@ -1,1 +1,25 @@
-    Finished `release` profile [optimized] target(s) in 0.02s
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling libc v0.2.191
+   Compiling cpufeatures v0.3.2
+   Compiling getrandom v0.4.4
+   Compiling rand_core v0.10.1
+   Compiling cfg-if v1.0.5
+   Compiling thiserror v2.0.21
+   Compiling foldhash v0.2.0
+   Compiling oxiri v0.2.11
+   Compiling oxilangtag v0.1.6
+   Compiling arraydeque v0.5.1
+   Compiling memchr v2.8.4
+   Compiling hashbrown v0.17.2
+   Compiling chacha20 v0.10.2
+   Compiling hashlink v0.12.3
+   Compiling syn v3.0.10
+   Compiling yaml-rust2 v0.13.2
+   Compiling rand v0.10.5
+   Compiling thiserror-impl v2.0.21
+   Compiling oxrdf v0.3.6
+   Compiling oxttl v0.2.6
+   Compiling yarrrml-translator v0.1.0 (full+compliance/translator)
+    Finished `release` profile [optimized] target(s) in 21.10s
