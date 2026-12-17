@@ -79,14 +79,17 @@ uv run --script evaluation/run_rml_coverage.py \
 
 Use `--no-build` to reuse existing release binaries. Without `--output-dir`, the runner creates a timestamped directory under `evaluation/rml-coverage-results/`.
 
-## Inspect the evidence
+## Read the results
 
-| Artifact | What it contains |
-| :--- | :--- |
-| [`summary.csv`][summary] | One row per implementation and RML module |
-| [`cases.csv`][cases] | One row per implementation and fixture, with the graph verdict, exit code, warning status and artifact directory |
-| [`failure-details.csv`](evaluation/failure-details.csv) | Root cause and evidence paths for each of the 23 failed pairs |
-| [Baseline artifacts](evaluation/rml-coverage-results/20261216-130033-674206/) | Build logs and each translator's `actual.ttl` and `stderr.log` |
+### Compare translators with `summary.csv`
 
-For a case in `cases.csv`, resolve its `artifacts` column relative to the run directory. The corresponding input, reference Turtle and case metadata are under `evaluation/rml-coverage/<module>/<case>/`. The evidence paths in `failure-details.csv` are relative to the repository root.
+Each row summarizes one translator on one RML module. Read `total` for the number of cases run and `failed` for the final failure count. The number of passes is `total - failed`. For example, `full+compliance` ran **65** cases in `rml-io` and **2** failed, so **63** passed. [Module totals][summary]
+
+### Find individual cases with `cases.csv`
+
+Each row records one translator's result on one fixture. Filter by `implementation` and `module` to see the cases behind a summary row. `status` records the graph comparison or a run error. A case passes when its status is `exact` or `normalized` and `warning_mismatch` is `False`. An `exit_code` of `0` means the translator completed successfully. The graph and warning checks determine the test verdict. [Case results][cases]
+
+For the two `full+compliance` failures in `rml-io`, `RMLSTC0003` has status `mismatch` because its mapping graph differs from the reference. `RMLTTC0005b` has status `normalized` because the graph matches after normalization, and `warning_mismatch=True` because it emitted an unexpected warning. [Failure explanations](evaluation/failure-details.csv)
+
+To inspect a case, open the directory in its `artifacts` column relative to the run directory. It contains `actual.ttl` and `stderr.log`. The corresponding input and reference mapping are under `evaluation/rml-coverage/<module>/<case>/`. [Baseline artifacts](evaluation/rml-coverage-results/20261216-130033-674206/)
 
