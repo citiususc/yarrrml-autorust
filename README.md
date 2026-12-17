@@ -2,7 +2,7 @@
 
 **Four usable YARRRML-to-RML command-line translators written in Rust.** Each implementation was generated independently with an LLM and can translate your own YARRRML files into RML mappings in Turtle. The included benchmark compares all four translators across 260 fixtures using the YARRRML test suite's normalization rules.
 
-[Translate a file](#translate-a-file) · [Reproduce the results](#reproduce-the-results) · [Failure report](evaluation/REPORT.md) · [Module summary][summary] · [Case results][cases]
+[Translate a file](#translate-a-file) · [Reproduce the results](#reproduce-the-results) · [Failure report](evaluation/REPORT.md) · [Module summary](evaluation/rml-coverage-results/20261216-130033-674206/summary.csv) · [Case results](evaluation/rml-coverage-results/20261216-130033-674206/cases.csv)
 
 ## Translate a file
 
@@ -81,15 +81,16 @@ Use `--no-build` to reuse existing release binaries. Without `--output-dir`, the
 
 ## Read the results
 
-### Compare translators with `summary.csv`
+| File | What it shows |
+| :--- | :--- |
+| [`summary.csv`](evaluation/rml-coverage-results/20261216-130033-674206/summary.csv) | One row per translator and RML module, with totals and failure counts |
+| [`cases.csv`](evaluation/rml-coverage-results/20261216-130033-674206/cases.csv) | One row per translator and test case, with the graph result, exit code, warnings and artifact path |
+| [`failure-details.csv`](evaluation/failure-details.csv) | Cause and evidence for each of the 23 failed tests |
+| [Baseline artifacts](evaluation/rml-coverage-results/20261216-130033-674206/) | Build logs, generated Turtle and diagnostics |
 
-Each row summarizes one translator on one RML module. Read `total` for the number of cases run and `failed` for the final failure count. The number of passes is `total - failed`. For example, `full+compliance` ran **65** cases in `rml-io` and **2** failed, so **63** passed. [Module totals][summary]
+In `summary.csv`, subtract `failed` from `total` to get the number of passes. For example, `full+compliance` passed **63 of 65** cases in `rml-io`.
 
-### Find individual cases with `cases.csv`
+To see which two failed, filter `cases.csv` by `implementation=full+compliance` and `module=rml-io`. `RMLSTC0003` has `status=mismatch` because its mapping graph differs from the reference. `RMLTTC0005b` has `status=normalized` because the graph matches after normalization, but `warning_mismatch=True` because it emitted an unexpected warning.
 
-Each row records one translator's result on one fixture. Filter by `implementation` and `module` to see the cases behind a summary row. `status` records the graph comparison or a run error. A case passes when its status is `exact` or `normalized` and `warning_mismatch` is `False`. An `exit_code` of `0` means the translator completed successfully. The graph and warning checks determine the test verdict. [Case results][cases]
-
-For the two `full+compliance` failures in `rml-io`, `RMLSTC0003` has status `mismatch` because its mapping graph differs from the reference. `RMLTTC0005b` has status `normalized` because the graph matches after normalization, and `warning_mismatch=True` because it emitted an unexpected warning. [Failure explanations](evaluation/failure-details.csv)
-
-To inspect a case, open the directory in its `artifacts` column relative to the run directory. It contains `actual.ttl` and `stderr.log`. The corresponding input and reference mapping are under `evaluation/rml-coverage/<module>/<case>/`. [Baseline artifacts](evaluation/rml-coverage-results/20261216-130033-674206/)
+The `artifacts` path in `cases.csv` is relative to the run directory and leads to `actual.ttl` and `stderr.log`. The input and reference mapping are under `evaluation/rml-coverage/<module>/<case>/`.
 
