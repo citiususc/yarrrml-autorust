@@ -1,6 +1,8 @@
-# Why the RML coverage cases fail
+# RML coverage failure report
 
-The four translators completed **1,040 implementation–case evaluations**. The baseline recorded **1,020 passes after normalization, 13 graph mismatches and 7 translation errors**. Three of the passes produced a warning that the fixture did not expect; these count as failures, for a total of **23 failed pairs**. All four translators built successfully. Every reference mapping and every generated mapping from a successful translation parsed as Turtle.
+[Reproduce the results](../README.md#reproduce-the-results) · [Failure index](failure-details.csv)
+
+The four translators completed **1,040 implementation–case evaluations**. The baseline recorded **1,020 graph matches after normalization, 13 graph mismatches and 7 translation errors**. Three graph matches also produced an unexpected warning, bringing the totals to **1,017 passes and 23 failures**. All four translators built successfully. Every reference mapping and every generated mapping from a successful translation parsed as Turtle.
 
 ## Results by module
 
@@ -18,21 +20,24 @@ Each cell gives the passed cases over the cases tested.
 
 The baseline includes the [module summary](rml-coverage-results/20261216-130033-674206/summary.csv), [all case verdicts](rml-coverage-results/20261216-130033-674206/cases.csv), generated Turtle and stderr. The [failure index](failure-details.csv) identifies the cause and evidence paths for every failed pair.
 
-The failures fall into three groups:
+## Failure breakdown
 
-- **Translator bugs** (8 pairs): `no-algorithm` rejects the root index `$(#)` of a logical view (6), `no-grammar` rejects a function parameter written as a term map (1), and `full` adds a datatype map to a typed constant (1).
-- **Inconsistent or undefined expectations** (12 pairs): the fixtures expect two different RML forms for a constant with a language (8), and the YARRRML spec defines no RML IRI for `sparqlcsv` (4).
-- **Warnings** (3 pairs): three translators warn about UTF-16 for N-Quads where the fixture expects no warning.
+| Finding | Failed pairs | Affected modules |
+| :--- | ---: | :--- |
+| Translator bugs | 8 | Core, Functions, Logical Views |
+| Inconsistent fixtures or underspecified vocabulary | 12 | Core, I/O |
+| Unexpected warnings on matching graphs | 3 | I/O |
+| **Total** | **23** | |
 
 ## How the comparison works
 
-The runner parses generated and expected Turtle with the same fixture-specific base IRI. A pair passes exactly when the two graphs are isomorphic, and after normalization when the normalized graphs are isomorphic. The normalization is the one of the YARRRML test cases, in [rml_compare.py](rml_compare.py), a copy of `tools/rml_compare.py` of the test suite:
+The runner parses generated and expected Turtle with the same fixture-specific base IRI. It uses `same_rules` to decide whether the mappings match and checks raw graph isomorphism to label matches as `exact` or `normalized`. The comparison uses the YARRRML test suite's normalization rules. [rml_compare.py](rml_compare.py)
 
-- all shortcuts of the RML specs expanded (RML Core constant and reference shortcuts, RML-FNML constant shortcuts) and `rml:class` written as a predicate-object map;
-- class assertions that the mapping structure implies dropped (`rml:TriplesMap`, `rml:LogicalSource`, `rml:Source`, `rml:Target`, `rml:LogicalTarget`, `rml:LogicalView` and others);
-- default term types made explicit, for ordinary term maps and also for RML-FNML input value, function, parameter and return maps and for RML-CC gather maps (a blank node without a template, an IRI with one); `rml:termType` dropped on constant term maps;
-- the defaults `rml:encoding rml:UTF-8`, `rml:strategy rml:append` and `rml:allowEmptyListAndContainer false` dropped;
-- a blank node shared by several rules treated as one copy per rule.
+- Expand RML Core constant and reference shortcuts, RML-FNML constant shortcuts and `rml:class`.
+- Drop class assertions implied by the mapping structure, including `rml:TriplesMap`, `rml:Source` and `rml:Target`.
+- Make default term types explicit on regular term maps, RML-FNML maps and RML-CC gather maps. Drop `rml:termType` on constant term maps.
+- Remove stated defaults for UTF-8 encoding, append strategy and disallowing empty collections.
+- Copy shared blank nodes once per incoming reference.
 
 No pair passed without normalization. For each graph mismatch, a targeted edit of the generated mapping made the normalized graphs isomorphic. For the translation errors, the input, stderr and corresponding Rust parser branch identify the rejection. These diagnostic edits were applied in memory during the analysis. The saved verdicts and artifacts reflect the original run.
 
@@ -55,17 +60,17 @@ The benchmark measures agreement with the bundled mapping graphs. It does not ex
 
 ## RML-FNML functions · 1 translation error
 
-`no-grammar` rejects the nested parameter in `RMLFNMLTC0005-CSV`. The outer function name is present. The parameter value is itself a term map with a nested `value` and `type: iri`. The parser passes the nested mapping to its generic expression handler, whose mapping branch requires a function key. The diagnostic is `missing function`, and the CLI emits no Turtle. [Input](rml-coverage/rml-fnml/RMLFNMLTC0005-CSV/mapping.yml) · [Parameter parsing](no-grammar/translator/src/term.rs#L637-L670) · [Expression parsing](no-grammar/translator/src/term.rs#L127-L135) · [stderr](rml-coverage-results/20261216-130033-674206/no-grammar/rml-fnml/RMLFNMLTC0005-CSV/stderr.log)
+`no-grammar` rejects the nested parameter in `RMLFNMLTC0005-CSV`. The outer function name is present. The parameter value is itself a term map with a nested `value` and `type: iri`. The parser passes the nested mapping to its generic expression handler, whose mapping branch requires a function key. The diagnostic is `missing function`, and the CLI emits no Turtle. [Input](rml-coverage/rml-fnml/RMLFNMLTC0005-CSV/mapping.yml) · [Parameter parsing](../implementations/no-grammar/translator/src/term.rs#L637-L670) · [Expression parsing](../implementations/no-grammar/translator/src/term.rs#L127-L135) · [stderr](rml-coverage-results/20261216-130033-674206/no-grammar/rml-fnml/RMLFNMLTC0005-CSV/stderr.log)
 
 ## RML Logical Views · 6 translation errors
 
-`no-algorithm` rejects the bare root index in `$(#)`. Its scope check strips a trailing `.#` for field-qualified indices and then looks up the remaining string in the declared field set. A bare `#` has no such suffix and fails the lookup. RML-LV defines `#` as an implicit, referenceable root index. The affected cases are `RMLLVTC0003a`, `RMLLVTC0004a`, `RMLLVTC0006f`, `RMLLVTC0007a`, `RMLLVTC0007b` and `RMLLVTC0007c`. [Scope check](no-algorithm/translator/src/term.rs#L129-L135) · [Example input](rml-coverage/rml-lv/RMLLVTC0003a/mapping.yml) · [Example stderr](rml-coverage-results/20261216-130033-674206/no-algorithm/rml-lv/RMLLVTC0003a/stderr.log) · [RML-LV iterator definition](<full/rml-modules/RML Logical Views.html#logical-view-iterator>)
+`no-algorithm` rejects the bare root index in `$(#)`. Its scope check strips a trailing `.#` for field-qualified indices and then looks up the remaining string in the declared field set. A bare `#` has no such suffix and fails the lookup. RML-LV defines `#` as an implicit, referenceable root index. The affected cases are `RMLLVTC0003a`, `RMLLVTC0004a`, `RMLLVTC0006f`, `RMLLVTC0007a`, `RMLLVTC0007b` and `RMLLVTC0007c`. [Scope check](../implementations/no-algorithm/translator/src/term.rs#L129-L135) · [Example input](rml-coverage/rml-lv/RMLLVTC0003a/mapping.yml) · [Example stderr](rml-coverage-results/20261216-130033-674206/no-algorithm/rml-lv/RMLLVTC0003a/stderr.log) · [RML-LV iterator definition](<../implementations/full/rml-modules/RML Logical Views.html#logical-view-iterator>)
 
 ## RML-CC and RML-IO Registry · 0 failures
 
 Every translator passed all 28 collection and container cases and all 58 registry cases.
 
-## Changes from the previous baseline
+## Baseline history
 
 The first version of this baseline used a narrower normalization of the runner's own and recorded 259 failed pairs. A rerun with the test suite's normalization produced identical generated mappings; only the verdicts, the summary and the build logs changed. The previous normalization made default term types explicit only for subject, predicate, object and graph maps, and kept `rml:Target` assertions. Under the test suite's normalization, 236 pairs pass that failed before:
 

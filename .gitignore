@@ -5,5 +5,5 @@ __pycache__/
 .venv/
 target/
 
-/rml-coverage-results/*
-!/rml-coverage-results/20261216-130033-674206/
+/evaluation/rml-coverage-results/*
+!/evaluation/rml-coverage-results/20261216-130033-674206/

@@ -18,15 +18,16 @@ import sys
 from rdflib import Graph
 from rdflib.compare import isomorphic
 
-from rml_compare import canonical
+from rml_compare import same_rules
 
 
-ROOT = Path(__file__).resolve().parent
+EVALUATION = Path(__file__).resolve().parent
+IMPLEMENTATIONS = EVALUATION.parent / "implementations"
 PROJECTS = {
-    "full": ROOT / "full/translator/translator",
-    "full+compliance": ROOT / "full+compliance/translator",
-    "no-algorithm": ROOT / "no-algorithm/translator",
-    "no-grammar": ROOT / "no-grammar/translator",
+    "full": IMPLEMENTATIONS / "full/translator/translator",
+    "full+compliance": IMPLEMENTATIONS / "full+compliance/translator",
+    "no-algorithm": IMPLEMENTATIONS / "no-algorithm/translator",
+    "no-grammar": IMPLEMENTATIONS / "no-grammar/translator",
 }
 BINARY = "yarrrml-translator"
 BASE_IRI = re.compile(r"^\*\*Default Base IRI\*\*:\s+(\S+)$", re.MULTILINE)
@@ -50,7 +51,7 @@ def read_fixture(case):
     warning = EXPECT_WARNING.search(notes)
     expected_warning = None if warning is None else warning[1] == "Yes"
     reference = turtle((case / "mapping.ttl").read_bytes(), base[1])
-    return base[1], expected_warning, reference, canonical(reference)
+    return base[1], expected_warning, reference
 
 
 def build(project, log, no_build):
@@ -93,25 +94,23 @@ def run_case(binary, case, fixture, artifacts, timeout):
     if isinstance(fixture, str):
         return "invalid_fixture", code, warnings, "", fixture
 
-    base, expected_warning, reference, normalized_reference = fixture
+    base, expected_warning, reference = fixture
     warning_mismatch = expected_warning is not None and bool(warnings) != expected_warning
     try:
         actual = turtle((artifacts / "actual.ttl").read_bytes(), base)
     except (SyntaxError, ValueError) as error:
         return "invalid_turtle", code, warnings, warning_mismatch, str(error)
 
-    if isomorphic(actual, reference):
-        return "exact", code, warnings, warning_mismatch, ""
-    # The normalization of the YARRRML test cases (rml_compare.py): shortcuts expanded, inferable classes dropped,
-    # RML default term types made explicit (also for RML-CC gather maps and RML-FNML input value maps).
-    if isomorphic(canonical(actual), normalized_reference):
-        return "normalized", code, warnings, warning_mismatch, ""
-    detail = f"Generated RDF has {len(actual)} triples. Reference has {len(reference)}."
-    return "mismatch", code, warnings, warning_mismatch, detail
+    if not same_rules(reference, actual):
+        detail = f"Generated RDF has {len(actual)} triples. Reference has {len(reference)}."
+        return "mismatch", code, warnings, warning_mismatch, detail
+
+    status = "exact" if isomorphic(actual, reference) else "normalized"
+    return status, code, warnings, warning_mismatch, ""
 
 
 def main():
-    suite = ROOT / "rml-coverage"
+    suite = EVALUATION / "rml-coverage"
     modules = sorted({path.parent.parent.name for path in suite.glob("*/*/mapping.yml")})
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--implementation", action="append", choices=PROJECTS, help="Repeat to select multiple implementations")
@@ -130,7 +129,7 @@ def main():
     if not cases:
         parser.error(f"no cases found under {suite}")
 
-    output = args.output_dir or ROOT / "rml-coverage-results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    output = args.output_dir or EVALUATION / "rml-coverage-results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     output = output.resolve()
     try:
         output.mkdir(parents=True, exist_ok=False)

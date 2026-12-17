@@ -36,7 +36,7 @@ To include the supplied suite, set `YARRRML_SPEC_EXAMPLES` to an absolute path t
 ```sh
 export CARGO_NET_OFFLINE=true
 cargo build --release --offline --locked
-YARRRML_SPEC_EXAMPLES="$(cd ../../full/spec-examples && pwd)" \
+YARRRML_SPEC_EXAMPLES="$(cd ../../spec-examples && pwd)" \
 YARRRML_TRANSLATOR_BIN="$PWD/target/release/yarrrml-translator" \
 cargo test --offline --locked -- --nocapture
 ```

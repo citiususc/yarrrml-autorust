@@ -1,36 +1,79 @@
-# YARRRML translator coverage
+# YARRRML translator experiment
 
-This repository compares four independent Rust YARRRML-to-RML translators against the same 260 RML coverage fixtures. The [English failure report](REPORT.md) explains the 23 failed implementation–case pairs in the checked-in run. [Failure details](failure-details.csv) links each failed pair to its input, reference mapping, generated mapping and diagnostics.
+Four independently implemented Rust translators turn the same **260 YARRRML fixtures** into RML. The experiment compares their generated Turtle mappings using the normalization rules from the YARRRML test suite.
 
-## Run the suite
-
-Install a stable Rust toolchain with Cargo and [uv](https://docs.astral.sh/uv/). Run from the repository root.
-
-```sh
-uv run --script run_rml_coverage.py
-```
-
-The runner builds all four binaries in release mode using their Cargo lockfiles. The script metadata pins rdflib for Turtle parsing and graph comparison. Generated and expected mappings are compared after the normalization of the YARRRML test cases, in [rml_compare.py](rml_compare.py) (a copy of `tools/rml_compare.py` of the test cases). The initial dependency download may require network access.
-
-```sh
-uv run --script run_rml_coverage.py --implementation full+compliance --module rml-fnml
-```
-
-Repeat either filter to select multiple values. Use `--no-build` to reuse existing release binaries, `--output-dir PATH` to choose a new output directory and `--timeout SECONDS` to set the per-case limit. The runner writes its reports before returning exit status `1` for failed cases.
+[Reproduce the results](#reproduce-the-results) · [Failure report](evaluation/REPORT.md) · [Module summary][summary] · [Case results][cases]
 
 ## Repository layout
 
-| Path | Contents |
-| --- | --- |
-| [full/](full/), [full+compliance/](full+compliance/), [no-algorithm/](no-algorithm/), [no-grammar/](no-grammar/) | Translator sources, lockfiles, original experiment inputs and per-translator tests |
-| [rml-coverage/](rml-coverage/) | YARRRML fixtures, expected RML mappings, test data and upstream provenance |
-| [run_rml_coverage.py](run_rml_coverage.py) | Build, translate, compare and collect results |
-| [rml_compare.py](rml_compare.py) | Normalization and comparison of RML rules, copied from the YARRRML test cases |
-| [REPORT.md](REPORT.md) and [failure-details.csv](failure-details.csv) | English analysis and per-case evidence |
-| [Baseline results](rml-coverage-results/20261216-130033-674206/) | Checked-in CSVs, build logs, generated Turtle and stderr |
+```text
+implementations/
+  full/
+  full+compliance/
+  no-algorithm/
+  no-grammar/
+evaluation/
+  run_rml_coverage.py       Run all four translators and collect results
+  verify_baseline.sh        Re-run the experiment and compare both CSVs
+  rml_compare.py            Shared RML mapping comparator
+  rml-coverage/             RML coverage fixtures and upstream provenance
+  rml-coverage-results/     Baseline and local runs
+  REPORT.md                 Failure analysis
+  failure-details.csv       Evidence for every failed pair
+```
 
-Each run writes `summary.csv` with one row per implementation and module, and `cases.csv` with one row per implementation and fixture. The default destination is a new timestamped directory under `rml-coverage-results/`. Git tracks the baseline directory and ignores subsequent default runs and generated Cargo targets.
+[Implementations](implementations/) contains the Rust projects, prompts, specifications and translator-specific tests. [Evaluation](evaluation/) contains the shared fixtures, comparator, runner and results. The cross-implementation experiment is run from the repository root using the commands below.
 
-## Fixture provenance
+## Baseline results
 
-The case READMEs credit the original RML test cases. The source repositories and exact revisions are listed in [sources.txt](rml-coverage/sources.txt). The [suite README](rml-coverage/README.md) describes how fixtures were selected and generated. Its upstream fixture-generation utilities are outside this snapshot. The checked-in fixtures are sufficient to run the evaluation.
+Across **1,040 evaluations**, **1,017 passed** and **23 failed**. The failures comprise 13 mapping graph mismatches, seven translation errors and three unexpected warnings on matching graphs. [Failure explanations and evidence](evaluation/REPORT.md)
+
+| Implementation | Material supplied for implementation | Passed | Failed |
+| :--- | :--- | ---: | ---: |
+| [`full`](implementations/full/) | Full YARRRML specification and schema | 254 / 260 | 6 |
+| [`full+compliance`](implementations/full+compliance/) | Full specification, schema and YARRRML compliance cases | 257 / 260 | 3 |
+| [`no-algorithm`](implementations/no-algorithm/) | Specification without the translation algorithm, with the schema | 250 / 260 | 10 |
+| [`no-grammar`](implementations/no-grammar/) | Specification without the grammar or schema | 256 / 260 | 4 |
+
+The comparison covers RML Core, I/O, I/O Registry, Collections and Containers, Functions, and Logical Views. The scores measure agreement with the reference mapping and warning expectations. The experiment stops at mapping generation. [Results by module](evaluation/REPORT.md#results-by-module)
+
+## Reproduce the results
+
+Install Rust with Cargo, Python 3.10 or later, and uv. The repository was re-run with Rust and Cargo 1.100.1, Python 3.15.2 and uv 0.13.3. Cargo uses each translator's lockfile and uv installs the runner's pinned `rdflib==7.6.0`. The first run may need network access to fetch dependencies. [Rust installation](https://rustup.rs/) · [uv installation](https://docs.astral.sh/uv/getting-started/installation/)
+
+Clone the repository if you need a fresh checkout.
+
+```sh
+git clone https://github.com/dachafra/yarrrml-llm-experiment.git
+cd yarrrml-llm-experiment
+```
+
+From the repository root, run the baseline verification.
+
+```sh
+./evaluation/verify_baseline.sh
+```
+
+The verifier runs all four translators and compares `summary.csv` and `cases.csv` with the checked-in baseline. It expects the runner to exit with status `1` because the baseline includes known failures. The verifier exits with status `0` when both CSVs match and prints where it saved the new run. [Verification script](evaluation/verify_baseline.sh)
+
+To iterate on one implementation or module, run a smaller selection. Repeat either filter to select multiple values.
+
+```sh
+uv run --script evaluation/run_rml_coverage.py \
+  --implementation full+compliance \
+  --module rml-fnml
+```
+
+Use `--no-build` to reuse existing release binaries. Without `--output-dir`, the runner creates a timestamped directory under `evaluation/rml-coverage-results/`.
+
+## Inspect the evidence
+
+| Artifact | What it contains |
+| :--- | :--- |
+| [`summary.csv`][summary] | One row per implementation and RML module |
+| [`cases.csv`][cases] | One row per implementation and fixture, with the graph verdict, exit code, warning status and artifact directory |
+| [`failure-details.csv`](evaluation/failure-details.csv) | Root cause and evidence paths for each of the 23 failed pairs |
+| [Baseline artifacts](evaluation/rml-coverage-results/20261216-130033-674206/) | Build logs and each translator's `actual.ttl` and `stderr.log` |
+
+For a case in `cases.csv`, resolve its `artifacts` column relative to the run directory. The corresponding input, reference Turtle and case metadata are under `evaluation/rml-coverage/<module>/<case>/`. The evidence paths in `failure-details.csv` are relative to the repository root.
+
