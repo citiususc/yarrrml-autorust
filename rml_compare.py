@@ -1,5 +1,5 @@
 # Copied from the YARRRML test cases (https://github.com/kg-construct/yarrrml, test-cases/tools/rml_compare.py,
-# commit d31acfd), so that this experiment scores translators with the same normalization as the test suite.
+# commit 6e65c8a), so that this experiment scores translators with the same normalization as the test suite.
 # Keep the two copies in step.
 """Normalization and comparison of RML rules and RDF output for the YARRRML test cases.
 
@@ -151,7 +151,17 @@ def canonical(g: Graph, keep_stated_defaults: bool = False) -> Graph:
             literal = p in (RML.objectMap, RML.inputValueMap) and any(
                 has(tm, q) for q in (RML.reference, RML.datatypeMap, RML.languageMap))
             g.add((tm, RML.termType, RML.Literal if literal else RML.IRI))
-    return _unshare(g)
+    return _lowercase_language_tags(_unshare(g))
+
+
+def _lowercase_language_tags(g: Graph) -> Graph:
+    """Return g with language tags lowercased, as allowed by RDF 1.1."""
+    out = Graph()
+    for s, p, o in g:
+        if isinstance(o, Literal) and o.language:
+            o = Literal(str(o), lang=o.language.lower())
+        out.add((s, p, o))
+    return out
 
 
 def _fold_constant_language(g: Graph) -> None:
@@ -241,4 +251,4 @@ def quads_as_graph(path_or_data, fmt="nquads", data=False):
 
 
 def same_output(a: Graph, b: Graph) -> bool:
-    return isomorphic(a, b)
+    return isomorphic(_lowercase_language_tags(a), _lowercase_language_tags(b))

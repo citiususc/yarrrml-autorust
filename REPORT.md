@@ -20,7 +20,7 @@ The baseline includes the [module summary](rml-coverage-results/20261216-130033-
 
 The failures fall into three groups:
 
-- **Translator bugs** (11 pairs): `no-algorithm` rejects the root index `$(#)` of a logical view (6), `full` keeps a language map next to a language-tagged constant (3), `no-grammar` rejects a function parameter written as a term map (1), and `full` adds a datatype map to a typed constant (1).
+- **Translator bugs** (11 pairs): `no-algorithm` rejects the root index `$(#)` of a logical view (6), `full` keeps a language or datatype map next to a constant that already carries the tag or datatype (4), and `no-grammar` rejects a function parameter written as a term map (1).
 - **Undefined expectations** (4 pairs): the YARRRML spec defines no RML IRI for `sparqlcsv`.
 - **Warnings** (3 pairs): three translators warn about UTF-16 for N-Quads where the fixture expects no warning.
 
@@ -32,6 +32,7 @@ The runner parses generated and expected Turtle with the same fixture-specific b
 - class assertions that the mapping structure implies dropped (`rml:TriplesMap`, `rml:LogicalSource`, `rml:Source`, `rml:Target`, `rml:LogicalTarget`, `rml:LogicalView` and others);
 - default term types made explicit, for ordinary term maps and also for RML-FNML input value, function, parameter and return maps and for RML-CC gather maps (a blank node without a template, an IRI with one); `rml:termType` dropped on constant term maps;
 - a plain constant with a constant language map written as the language-tagged constant (`rml:constant "train"; rml:language "en"` as `rml:constant "train"@en`), which RML Core 8.5 makes the same term;
+- language tags compared in lowercase, as RDF 1.1 allows (`"x"@fr-BE` and `"x"@fr-be` compare equal);
 - the defaults `rml:encoding rml:UTF-8`, `rml:strategy rml:append` and `rml:allowEmptyListAndContainer false` dropped;
 - a blank node shared by several rules treated as one copy per rule.
 
@@ -41,8 +42,10 @@ The benchmark measures agreement with the bundled mapping graphs. It does not ex
 
 ## RML Core literals · 4 mismatches
 
-- **3 redundant language maps.** For a constant `value` with a `language`, the fixtures use two RML forms: `RMLTC0032a` and `RMLTC0032d` expect a plain `"Gaston Lagaffe"` with a constant language map, and `RMLTC0028c-JSON` expects the tagged constant `"train"@en`. Both forms generate the same language-tagged string, and the comparison treats them as the same rule, so `full+compliance` (plain constant and language map), `no-algorithm` and `no-grammar` (tagged constant) pass all three. `full` emits the tagged constant and also keeps the language map, and fails all three. It also lowercases the tag in the literal (`@fr-be`) while the language map keeps `fr-BE`. [Gaston fixture](rml-coverage/rml-core/RMLTC0032a/mapping.ttl) · [Train fixture](rml-coverage/rml-core/RMLTC0028c-JSON/mapping.ttl) · [`full` output](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0032a/actual.ttl)
-- **1 extra datatype map on a typed constant.** In `RMLTC0028a-JSON`, `full` emits the expected boolean constant, along with a separate datatype map pointing to `xsd:boolean`. Removing that extra datatype map accounts for the full graph difference. [Fixture](rml-coverage/rml-core/RMLTC0028a-JSON/mapping.ttl) · [Generated mapping](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0028a-JSON/actual.ttl)
+`full` writes a constant with a constant language or datatype as one literal, and then still emits the language or datatype map. [`emit_term_value`](full/translator/translator/src/compiler.rs#L1284-L1298) folds the annotation into the constant; the [annotation loop](full/translator/translator/src/compiler.rs#L1267-L1275) emits it again as a map. Removing that map makes each of the four rule graphs match.
+
+- **3 redundant language maps.** For a constant `value` with a `language`, the fixtures use two RML forms: `RMLTC0032a` and `RMLTC0032d` expect a plain `"Gaston Lagaffe"` with a constant language map, and `RMLTC0028c-JSON` expects the tagged constant `"train"@en`. Both forms generate the same language-tagged string, and the comparison treats them as the same rule, so `full+compliance` (plain constant and language map), `no-algorithm` and `no-grammar` (tagged constant) pass all three. `full` emits the tagged constant plus the language map and fails all three. Its literal has the tag in lowercase (`@fr-be` for `fr-BE`, from the RDF library); the comparison lowercases tags, so that is no difference. [Gaston fixture](rml-coverage/rml-core/RMLTC0032a/mapping.ttl) · [Train fixture](rml-coverage/rml-core/RMLTC0028c-JSON/mapping.ttl) · [`full` output](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0032a/actual.ttl)
+- **1 extra datatype map on a typed constant.** In `RMLTC0028a-JSON`, `full` emits the expected boolean constant `"true"^^xsd:boolean` plus a datatype map `xsd:boolean`. [Fixture](rml-coverage/rml-core/RMLTC0028a-JSON/mapping.ttl) · [Generated mapping](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0028a-JSON/actual.ttl)
 
 ## RML-IO sources and targets · 4 mismatches and 3 warning mismatches
 
@@ -75,3 +78,5 @@ The first version of this baseline used a narrower normalization of the runner's
 In each of these, the generated mapping states the same rules as the fixture and leaves out what RML implies.
 
 A later change to the normalization writes a plain constant with a constant language map as the language-tagged constant. The saved verdicts were rescored with it; the generated mappings are unchanged. Five more pairs pass: `RMLTC0028c-JSON` for `full+compliance`, and `RMLTC0032a` and `RMLTC0032d` for `no-algorithm` and `no-grammar`. Before, no translator could pass all three cases, because the fixtures use both forms.
+
+The comparison then also lowercased language tags. A rerun of the `rml-core` cases with it gave the same generated mappings, and a rescore of all saved pairs gave the same verdicts: `full`'s language cases, the only ones where the tag case differs, still fail on the extra language map.
