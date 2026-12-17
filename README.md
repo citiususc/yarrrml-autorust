@@ -39,14 +39,14 @@ evaluation/
 
 ## Baseline results
 
-Across **1,040 evaluations**, **1,017 passed** and **23 failed**. The failures comprise 13 mapping graph mismatches, seven translation errors and three unexpected warnings on matching graphs. [Failure explanations and evidence](evaluation/REPORT.md)
+Across **1,040 evaluations**, **1,022 passed** and **18 failed**. The failures comprise eight mapping graph mismatches, seven translation errors and three unexpected warnings on matching graphs. [Failure explanations and evidence](evaluation/REPORT.md)
 
 | Implementation | Material supplied for implementation | Passed | Failed |
 | :--- | :--- | ---: | ---: |
 | [`full`](implementations/full/) | Full YARRRML specification and schema | 254 / 260 | 6 |
-| [`full+compliance`](implementations/full+compliance/) | Full specification, schema and YARRRML compliance cases | 257 / 260 | 3 |
-| [`no-algorithm`](implementations/no-algorithm/) | Specification without the translation algorithm, with the schema | 250 / 260 | 10 |
-| [`no-grammar`](implementations/no-grammar/) | Specification without the grammar or schema | 256 / 260 | 4 |
+| [`full+compliance`](implementations/full+compliance/) | Full specification, schema and YARRRML compliance cases | 258 / 260 | 2 |
+| [`no-algorithm`](implementations/no-algorithm/) | Specification without the translation algorithm, with the schema | 252 / 260 | 8 |
+| [`no-grammar`](implementations/no-grammar/) | Specification without the grammar or schema | 258 / 260 | 2 |
 
 The comparison covers RML Core, I/O, I/O Registry, Collections and Containers, Functions, and Logical Views. The scores measure agreement with the reference mapping and warning expectations. The experiment stops at mapping generation. [Results by module](evaluation/REPORT.md#results-by-module)
 
@@ -57,7 +57,7 @@ Install Rust with Cargo, Python 3.10 or later, and uv. The repository was re-run
 Clone the repository if you need a fresh checkout.
 
 ```sh
-git clone https://github.com/dachafra/yarrrml-autorust.git
+git clone https://github.com/citiususc/yarrrml-autorust.git
 cd yarrrml-autorust
 ```
 
@@ -68,6 +68,8 @@ From the repository root, run the baseline verification.
 ```
 
 The verifier runs all four translators and compares `summary.csv` and `cases.csv` with the checked-in baseline. It expects the runner to exit with status `1` because the baseline includes known failures. The verifier exits with status `0` when both CSVs match and prints where it saved the new run. [Verification script](evaluation/verify_baseline.sh)
+
+The runner uses the repository's copy of the YARRRML test suite comparator, pinned to upstream commit `6e65c8a`. [Local comparator](evaluation/rml_compare.py) · [Upstream source](https://github.com/kg-construct/yarrrml/blob/6e65c8ae1ac00080285a88e2f518461ff77839ec/test-cases/tools/rml_compare.py)
 
 To iterate on one implementation or module, run a smaller selection. Repeat either filter to select multiple values.
 
@@ -85,7 +87,7 @@ Use `--no-build` to reuse existing release binaries. Without `--output-dir`, the
 | :--- | :--- |
 | [`summary.csv`](evaluation/rml-coverage-results/20261216-130033-674206/summary.csv) | One row per translator and RML module, with totals and failure counts |
 | [`cases.csv`](evaluation/rml-coverage-results/20261216-130033-674206/cases.csv) | One row per translator and test case, with the graph result, exit code, warnings and artifact path |
-| [`failure-details.csv`](evaluation/failure-details.csv) | Cause and evidence for each of the 23 failed tests |
+| [`failure-details.csv`](evaluation/failure-details.csv) | Cause and evidence for each of the 18 failed tests |
 | [Baseline artifacts](evaluation/rml-coverage-results/20261216-130033-674206/) | Build logs, generated Turtle and diagnostics |
 
 In `summary.csv`, subtract `failed` from `total` to get the number of passes. For example, `full+compliance` passed **63 of 65** cases in `rml-io`.

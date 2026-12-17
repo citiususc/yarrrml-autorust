@@ -2,7 +2,7 @@
 
 [Reproduce the results](../README.md#reproduce-the-results) · [Failure index](failure-details.csv)
 
-The four translators completed **1,040 implementation–case evaluations**. The baseline recorded **1,020 graph matches after normalization, 13 graph mismatches and 7 translation errors**. Three graph matches also produced an unexpected warning, bringing the totals to **1,017 passes and 23 failures**. All four translators built successfully. Every reference mapping and every generated mapping from a successful translation parsed as Turtle.
+The four translators completed **1,040 implementation–case evaluations**. The baseline recorded **1,025 graph matches after normalization, 8 graph mismatches and 7 translation errors**. Three graph matches also produced an unexpected warning, bringing the totals to **1,022 passes and 18 failures**. All four translators built successfully. Every reference mapping and every generated mapping from a successful translation parsed as Turtle.
 
 ## Results by module
 
@@ -11,12 +11,12 @@ Each cell gives the passed cases over the cases tested.
 | Module | `full` | `full+compliance` | `no-algorithm` | `no-grammar` |
 | --- | ---: | ---: | ---: | ---: |
 | `rml-cc` | 28/28 | 28/28 | 28/28 | 28/28 |
-| `rml-core` | 58/62 | 61/62 | 60/62 | 60/62 |
+| `rml-core` | 58/62 | 62/62 | 62/62 | 62/62 |
 | `rml-fnml` | 17/17 | 17/17 | 17/17 | 16/17 |
 | `rml-io` | 63/65 | 63/65 | 63/65 | 64/65 |
 | `rml-io-registry` | 58/58 | 58/58 | 58/58 | 58/58 |
 | `rml-lv` | 30/30 | 30/30 | 24/30 | 30/30 |
-| **Total** | **254/260** | **257/260** | **250/260** | **256/260** |
+| **Total** | **254/260** | **258/260** | **252/260** | **258/260** |
 
 The baseline includes the [module summary](rml-coverage-results/20261216-130033-674206/summary.csv), [all case verdicts](rml-coverage-results/20261216-130033-674206/cases.csv), generated Turtle and stderr. The [failure index](failure-details.csv) identifies the cause and evidence paths for every failed pair.
 
@@ -24,10 +24,10 @@ The baseline includes the [module summary](rml-coverage-results/20261216-130033-
 
 | Finding | Failed pairs | Affected modules |
 | :--- | ---: | :--- |
-| Translator bugs | 8 | Core, Functions, Logical Views |
-| Inconsistent fixtures or underspecified vocabulary | 12 | Core, I/O |
+| Translator bugs | 11 | Core, Functions, Logical Views |
+| Underspecified vocabulary | 4 | I/O |
 | Unexpected warnings on matching graphs | 3 | I/O |
-| **Total** | **23** | |
+| **Total** | **18** | |
 
 ## How the comparison works
 
@@ -36,21 +36,17 @@ The runner parses generated and expected Turtle with the same fixture-specific b
 - Expand RML Core constant and reference shortcuts, RML-FNML constant shortcuts and `rml:class`.
 - Drop class assertions implied by the mapping structure, including `rml:TriplesMap`, `rml:Source` and `rml:Target`.
 - Make default term types explicit on regular term maps, RML-FNML maps and RML-CC gather maps. Drop `rml:termType` on constant term maps.
+- Fold a plain constant with a constant language map into a language-tagged literal and lowercase language tags for comparison.
 - Remove stated defaults for UTF-8 encoding, append strategy and disallowing empty collections.
 - Copy shared blank nodes once per incoming reference.
 
-No pair passed without normalization. For each graph mismatch, a targeted edit of the generated mapping made the normalized graphs isomorphic. For the translation errors, the input, stderr and corresponding Rust parser branch identify the rejection. These diagnostic edits were applied in memory during the analysis. The saved verdicts and artifacts reflect the original run.
+No pair passed without normalization. For each graph mismatch, a targeted edit of the generated mapping made the normalized graphs isomorphic. For the translation errors, the input, stderr and corresponding Rust parser branch identify the rejection. These diagnostic edits were applied in memory during the analysis. The saved verdicts reflect the rerun with the updated comparator. All generated mappings and diagnostics matched the original artifacts byte for byte.
 
 The benchmark measures agreement with the bundled mapping graphs. It does not execute the generated mappings against the input data or compare their `output.nq` files.
 
-## RML Core literals · 9 mismatches
+## RML Core literals · 4 mismatches
 
-- **8 constant-language representation differences.** For the same YARRRML pattern, a constant `value` with a `language`, the fixtures expect two different RML forms. `RMLTC0032a` and `RMLTC0032d` expect a plain `"Gaston Lagaffe"` with a constant language map; `RMLTC0028c-JSON` expects the tagged constant `"train"@en`. No translator can pass all three with a single behaviour.
-  - `no-algorithm` and `no-grammar` emit only the tagged constant: they pass `RMLTC0028c-JSON` and fail `RMLTC0032a` and `RMLTC0032d`.
-  - `full+compliance` emits a plain constant with a language map: it passes `RMLTC0032a` and `RMLTC0032d` and fails `RMLTC0028c-JSON`.
-  - `full` emits the tagged constant and also keeps the language map, and fails all three. It also lowercases the tag in the literal (`@fr-be`) while the language map keeps `fr-BE`.
-
-  The YARRRML test suite's issue list records the tagged constant as the intended translation, which makes `RMLTC0032a` and `RMLTC0032d` the fixtures to revisit. [Gaston fixture](rml-coverage/rml-core/RMLTC0032a/mapping.ttl) · [Train fixture](rml-coverage/rml-core/RMLTC0028c-JSON/mapping.ttl) · [`full` output](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0032a/actual.ttl)
+- **3 redundant language maps.** For `RMLTC0028c-JSON`, `RMLTC0032a` and `RMLTC0032d`, `full` emits a language-tagged literal and a separate language map for the same tag. The other translators pass all three because the shared comparator treats a plain constant with a constant language map as equivalent to a language-tagged constant. With `full`, the extra map remains a graph difference. Removing it makes each mapping match. [Gaston fixture](rml-coverage/rml-core/RMLTC0032a/mapping.ttl) · [Train fixture](rml-coverage/rml-core/RMLTC0028c-JSON/mapping.ttl) · [Generated mapping](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0032a/actual.ttl)
 - **1 extra datatype map on a typed constant.** In `RMLTC0028a-JSON`, `full` emits the expected boolean constant, along with a separate datatype map pointing to `xsd:boolean`. Removing that extra datatype map accounts for the full graph difference. [Fixture](rml-coverage/rml-core/RMLTC0028a-JSON/mapping.ttl) · [Generated mapping](rml-coverage-results/20261216-130033-674206/full/rml-core/RMLTC0028a-JSON/actual.ttl)
 
 ## RML-IO sources and targets · 4 mismatches and 3 warning mismatches
@@ -82,3 +78,5 @@ The first version of this baseline used a narrower normalization of the runner's
 | RML Core dynamic language map with an explicit `rml:termType rml:Literal` (`RMLTC0031c-JSON`) | 3 |
 
 In each of these, the generated mapping states the same rules as the fixture and leaves out what RML implies.
+
+The comparator update to upstream commit `6e65c8a` accounts for five additional passes. `full+compliance` now passes `RMLTC0028c-JSON`, and `no-algorithm` and `no-grammar` each now pass `RMLTC0032a` and `RMLTC0032d`. The update also compares language tags case-insensitively. The remaining language mismatches come from the redundant language map emitted by `full`. [Upstream comparator](https://github.com/kg-construct/yarrrml/blob/6e65c8ae1ac00080285a88e2f518461ff77839ec/test-cases/tools/rml_compare.py)

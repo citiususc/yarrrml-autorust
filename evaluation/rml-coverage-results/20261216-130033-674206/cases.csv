@@ -335,7 +335,7 @@ full+compliance,rml-core,RMLTC0027b-JSON,normalized,0,0,False,,full+compliance/r
 full+compliance,rml-core,RMLTC0027c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0027c-JSON
 full+compliance,rml-core,RMLTC0028a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0028a-JSON
 full+compliance,rml-core,RMLTC0028b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0028b-JSON
-full+compliance,rml-core,RMLTC0028c-JSON,mismatch,0,0,False,Generated RDF has 17 triples. Reference has 15.,full+compliance/rml-core/RMLTC0028c-JSON
+full+compliance,rml-core,RMLTC0028c-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0028c-JSON
 full+compliance,rml-core,RMLTC0029a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0029a-JSON
 full+compliance,rml-core,RMLTC0030a-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030a-JSON
 full+compliance,rml-core,RMLTC0030b-JSON,normalized,0,0,False,,full+compliance/rml-core/RMLTC0030b-JSON
@@ -606,8 +606,8 @@ no-algorithm,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,no-algorithm/rml-cor
 no-algorithm,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031a-JSON
 no-algorithm,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031b-JSON
 no-algorithm,rml-core,RMLTC0031c-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0031c-JSON
-no-algorithm,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-algorithm/rml-core/RMLTC0032a
-no-algorithm,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-algorithm/rml-core/RMLTC0032d
+no-algorithm,rml-core,RMLTC0032a,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0032a
+no-algorithm,rml-core,RMLTC0032d,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0032d
 no-algorithm,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,no-algorithm/rml-core/RMLTC0033a-JSON
 no-algorithm,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0001-CSV
 no-algorithm,rml-fnml,RMLFNMLTC0002-CSV,normalized,0,0,False,,no-algorithm/rml-fnml/RMLFNMLTC0002-CSV
@@ -866,8 +866,8 @@ no-grammar,rml-core,RMLTC0030f-JSON,normalized,0,0,False,,no-grammar/rml-core/RM
 no-grammar,rml-core,RMLTC0031a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031a-JSON
 no-grammar,rml-core,RMLTC0031b-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031b-JSON
 no-grammar,rml-core,RMLTC0031c-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0031c-JSON
-no-grammar,rml-core,RMLTC0032a,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-grammar/rml-core/RMLTC0032a
-no-grammar,rml-core,RMLTC0032d,mismatch,0,0,False,Generated RDF has 8 triples. Reference has 9.,no-grammar/rml-core/RMLTC0032d
+no-grammar,rml-core,RMLTC0032a,normalized,0,0,False,,no-grammar/rml-core/RMLTC0032a
+no-grammar,rml-core,RMLTC0032d,normalized,0,0,False,,no-grammar/rml-core/RMLTC0032d
 no-grammar,rml-core,RMLTC0033a-JSON,normalized,0,0,False,,no-grammar/rml-core/RMLTC0033a-JSON
 no-grammar,rml-fnml,RMLFNMLTC0001-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0001-CSV
 no-grammar,rml-fnml,RMLFNMLTC0002-CSV,normalized,0,0,False,,no-grammar/rml-fnml/RMLFNMLTC0002-CSV
