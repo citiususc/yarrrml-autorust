@@ -1,8 +1,21 @@
-# YARRRML translator experiment
+# YARRRML AutoRust
 
-Four independently implemented Rust translators turn the same **260 YARRRML fixtures** into RML. The experiment compares their generated Turtle mappings using the normalization rules from the YARRRML test suite.
+**Four usable YARRRML-to-RML command-line translators written in Rust.** Each implementation was generated independently with an LLM and can translate your own YARRRML files into RML mappings in Turtle. The included benchmark compares all four translators across 260 fixtures using the YARRRML test suite's normalization rules.
 
-[Reproduce the results](#reproduce-the-results) · [Failure report](evaluation/REPORT.md) · [Module summary][summary] · [Case results][cases]
+[Translate a file](#translate-a-file) · [Reproduce the results](#reproduce-the-results) · [Failure report](evaluation/REPORT.md) · [Module summary][summary] · [Case results][cases]
+
+## Translate a file
+
+Install Rust with Cargo and run this example from the repository root. It builds the `full+compliance` translator and writes the generated RML mapping to `mapping.ttl`. [Rust installation](https://rustup.rs/)
+
+```sh
+cargo run --release --locked \
+  --manifest-path implementations/full+compliance/translator/Cargo.toml \
+  --bin yarrrml-translator -- \
+  evaluation/rml-coverage/rml-core/RMLTC0001b-JSON/mapping.yml > mapping.ttl
+```
+
+Replace the example input with your own YARRRML file. Each translator takes one input path, writes Turtle to standard output and sends diagnostics to standard error. The CLI generates the RML mapping for use with an RML processor. See the [baseline results](#baseline-results) for coverage and known differences.
 
 ## Repository layout
 
@@ -44,8 +57,8 @@ Install Rust with Cargo, Python 3.10 or later, and uv. The repository was re-run
 Clone the repository if you need a fresh checkout.
 
 ```sh
-git clone https://github.com/dachafra/yarrrml-llm-experiment.git
-cd yarrrml-llm-experiment
+git clone https://github.com/dachafra/yarrrml-autorust.git
+cd yarrrml-autorust
 ```
 
 From the repository root, run the baseline verification.
